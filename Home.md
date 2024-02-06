@@ -1,12 +1,21 @@
 In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
 
-# Tools and Frameworks used
-## Astro Static Site Generator [link](https://astro.build/)
+# Reading List
+## Astro
+The web framework for content driven site
+* Home page [link](https://astro.build/)
 * Documentation [link](https://docs.astro.build/en/getting-started/)
 * Astro prerequisites [link](https://docs.astro.build/en/install/auto/)
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
+## xAPI.js
+Communicate over xAPI using JavaScript.
+* Documentation [link](https://www.xapijs.dev/)
+## TinCanJS 
+* Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
+ 
 
-# Install Astro with it's Automatic CLI
+# Using a local static site to send xAPI statement to LRS
+
 * Need to have Node.js - v18.14.1 or higher, text editor such as VSCode, can use the Terminal as Astro is accessed through its command-line. interface (CLI).
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 `npm create astro@latest -- --template starlight`
