@@ -63,6 +63,53 @@ EXPOSE 8080
 node_modules
 dist
 ```
+* Create a folder called `nginx` in the project’s root directory and create a file called `nginx.conf` inside, with the following
+```
+worker_processes  1;
+
+events {
+  worker_connections  1024;
+}
+
+http {
+  server {
+    listen 8080;
+    server_name   _;
+
+    root   /usr/share/nginx/html;
+    index  index.html index.htm;
+    include /etc/nginx/mime.types;
+
+    gzip on;
+    gzip_min_length 1000;
+    gzip_proxied expired no-cache no-store private auth;
+    gzip_types text/plain text/css application/json application/javascript application/x-javascript text/xml application/xml application/xml+rss text/javascript;
+
+    error_page 404 /404.html;
+    location = /404.html {
+            root /usr/share/nginx/html;
+            internal;
+    }
+
+    location / {
+            try_files $uri $uri/index.html =404;
+    }
+  }
+}
+```
+* Build your container by running the following command in your project’s root directory.
+```
+docker build -t <your-astro-image-name> .
+
+```
+This will output an image, which you can run locally or deploy to any platform. I went with `docker build -t astro-starlight-documentation-site .`  
+
+* Run the image local container, with the following command
+```
+docker run -p <local-port>:<container-port> <your-astro-image-name>
+
+```
+
 
 ## Build the LRS Container
 
