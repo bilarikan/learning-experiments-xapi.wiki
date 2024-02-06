@@ -13,7 +13,9 @@ Communicate over xAPI using JavaScript.
 ### TinCanJS 
 JavaScript library for the Experience API (xAPI) (aka Tin Can API)
 * Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
- 
+### XAPI.com
+Site dedicated to helping you understand and implement xAPI (Experience API) [link](https://xapi.com/)
+
 
 ## Using a local static site to send xAPI statement to LRS
 
