@@ -20,6 +20,11 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
 
+**SQL LRS** A Learning Record Store (LRS) is a persistent store for xAPI statements and associated attachments and documents
+* Github [link](https://github.com/yetanalytics/lrsql)
+* Overview [link](https://github.com/yetanalytics/lrsql/blob/main/doc/overview.md)
+* Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
+
 # Experiment 1
 **Need to have** 
 * Node.js - v18.14.1 or higher.
@@ -109,13 +114,13 @@ http {
   }
 }
 ```
-* Build your container by running the following command in your project’s root directory.
+* Build the container by running the following command in your project’s root directory.
 ```
 docker build -t <your-astro-image-name> .
 ```
 This will output an image, which you can run locally or deploy to any platform. I went with `docker build -t astro-starlight-documentation-site .`  
 
-* Run the image local container, with the following command
+* Run the image as a local container, with the following command
 ```
 docker run -p <local-port>:<container-port> <your-astro-image-name>
 ```
@@ -124,6 +129,38 @@ docker run -p <local-port>:<container-port> <your-astro-image-name>
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
 ## Build the LRS Container
+* * Create a file called `Dockerfile` in the root directory for the SQL LRS files, with the following:
+```
+FROM yetanalytics/lrsql:latest
+
+# custom configuration
+ADD my_lrsql.json              /lrsql/config/lrsql.json
+
+# custom certs
+ADD my_server.key.pem          /lrsql/config/server.key.pem
+ADD my_server.crt.pem          /lrsql/config/server.crt.pem
+ADD my_cacert.pem              /lrsql/config/cacert.pem
+
+# custom authority
+ADD my_authority.json.template /lrsql/config/authority.json.template
+
+EXPOSE 8080
+EXPOSE 8443
+CMD ["/lrsql/bin/run_postgres.sh"]
+```
+An image build with this configuration file will build and run Postgres.
+
+* Build the SQL LRS docker image 
+```
+docker build -t <your-sqllrs-image-name> .
+```
+This will output an image, which you can run locally or deploy to any platform. I went with `docker build -t sqllrs-server .`  
+
+* Run the image as a local container, with the following command
+```
+docker run -p <local-port>:<container-port> <your-sqllrs-image-name>
+```
+* Replace `<local-port>` with an open port on your machine. Replace `<container-port>` with the port exposed by your Docker container (`8080` in the above examples.). I went with `docker run -p 8080:8080 sqllrs-server.
 
 
 ## Implement the xAPI Statement 
