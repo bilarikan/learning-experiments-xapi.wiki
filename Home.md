@@ -129,6 +129,7 @@ docker run -p <local-port>:<container-port> <your-astro-image-name>
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
 ## Run a temporary SQL LRS Container
+> Feel free to do this steps after implementing the xAPI statement, I originally planned to build and run an insecure SQL LRS container. I later had a few challenges with the certificates and security configurations as I tried to simply 
 * Temporarily run SQL LRS directly from the Docker CLI in its default SQLite configuration and insecure options
 ```
 docker run \
