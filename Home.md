@@ -100,16 +100,16 @@ http {
 * Build your container by running the following command in your project’s root directory.
 ```
 docker build -t <your-astro-image-name> .
-
 ```
 This will output an image, which you can run locally or deploy to any platform. I went with `docker build -t astro-starlight-documentation-site .`  
 
 * Run the image local container, with the following command
 ```
 docker run -p <local-port>:<container-port> <your-astro-image-name>
-
 ```
+Replace `<local-port>` with an open port on your machine. Replace `<container-port>` with the port exposed by your Docker container (`8080` in the above examples.). I went with `docker run -p 4321:8080 astro-starlight-documentation-site .` 
 
+* You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
 ## Build the LRS Container
 
