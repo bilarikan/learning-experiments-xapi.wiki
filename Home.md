@@ -6,6 +6,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Documentation [link](https://docs.astro.build/en/getting-started/)
 * Astro prerequisites [link](https://docs.astro.build/en/install/auto/)
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
+* Build an Astro site with Docker [link](https://docs.astro.build/en/recipes/docker/)
 
 **xAPI.js** Communicate over xAPI using JavaScript.
 * Documentation [link](https://www.xapijs.dev/)
