@@ -25,6 +25,9 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Overview [link](https://github.com/yetanalytics/lrsql/blob/main/doc/overview.md)
 * Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
 
+**xAPI Specification** 
+* Github [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
+
 # Experiment 1
 In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.  
 **Need to have** 
