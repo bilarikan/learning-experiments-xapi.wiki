@@ -23,8 +23,8 @@ In this experiment I aim to locally host a simple static site, locally host an L
 * Need to have Node.js - v18.14.1 or higher, text editor such as VSCode, can use the Terminal as Astro is accessed through its command-line. interface (CLI).
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 `npm create astro@latest -- --template starlight`
-* * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
-* * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
+  * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
+  * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
 
 > **Questions I have at the moment**  
 > - [ ] The Astro theme seems to only work with Markdown .md and .mdx files and syntax to display the webpages.
@@ -32,6 +32,6 @@ In this experiment I aim to locally host a simple static site, locally host an L
 > - [ ] Figure out if javascript will be the only way to send the json (xapi statement)
 
 * Running the command `npm run build` will build the production site to ./dist/ with full html and Javascript
-* * Running the command `npm run preview` will let you preview the build locally
+  * Running the command `npm run preview` will let you preview the build locally
 
 
