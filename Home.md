@@ -20,9 +20,10 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 
 # Experiment 1
 **Need to have** 
-* Node.js - v18.14.1 or higher
-*  text editor such as VSCode
+* Node.js - v18.14.1 or higher.
+* Text editor such as VSCode.
 * Know how to use the Terminal, as Astro is accessed through its command-line. interface (CLI).
+* Docker installed on your local machine. 
 
 ## Build the site
 In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.
@@ -40,8 +41,28 @@ In this experiment I'll aim to locally host a simple static site, locally host a
 
 * Running the command `npm run build` will build the production site to ./dist/ with full html and Javascript
 * Running the command `npm run preview` will let you preview the build locally
-## Build the Site Container
 
+## Build an NGINX Site Container 
+* Create a file called `Dockerfile` in the project’s root directory, with the following:
+```
+FROM node:lts AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm install
+COPY . .
+RUN npm run build
+
+FROM nginx:alpine AS runtime
+COPY ./nginx/nginx.conf /etc/nginx/nginx.conf
+COPY --from=build /app/dist /usr/share/nginx/html
+EXPOSE 8080
+```
+* Add a '.dockerignore' file in project root to describe which files or folders should be ignored in the Docker `COPY` or `ADD` commands.
+```
+.DS_Store
+node_modules
+dist
+```
 
 ## Build the LRS Container
 
