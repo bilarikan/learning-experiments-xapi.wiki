@@ -18,7 +18,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 
 
 # Experiment 1
-In this experiment I aim to locally host a simple static site, locally host an LRS, and send an xAPI statement to the LRS.
+In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.
 
 * Need to have Node.js - v18.14.1 or higher, a text editor such as VSCode, and are able to use the Terminal as Astro is accessed through its command-line. interface (CLI).
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
@@ -32,6 +32,6 @@ In this experiment I aim to locally host a simple static site, locally host an L
 > - [ ] Figure out if javascript will be the only way to send the json (xapi statement)
 
 * Running the command `npm run build` will build the production site to ./dist/ with full html and Javascript
-  * Running the command `npm run preview` will let you preview the build locally
+* Running the command `npm run preview` will let you preview the build locally
 
 
