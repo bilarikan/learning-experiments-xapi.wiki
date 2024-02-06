@@ -1,23 +1,24 @@
 In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
 
-## Reading List
-### Astro
+# Reading List
+## Astro
 The web framework for content driven site
 * Home page [link](https://astro.build/)
 * Documentation [link](https://docs.astro.build/en/getting-started/)
 * Astro prerequisites [link](https://docs.astro.build/en/install/auto/)
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
-### xAPI.js
+## xAPI.js
 Communicate over xAPI using JavaScript.
 * Documentation [link](https://www.xapijs.dev/)
-### TinCanJS 
+## TinCanJS 
 JavaScript library for the Experience API (xAPI) (aka Tin Can API)
 * Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
-### XAPI.com
+## XAPI.com
 Site dedicated to helping you understand and implement xAPI (Experience API) [link](https://xapi.com/)
 
 
-## Using a local static site to send xAPI statement to LRS
+# Experiment 1
+In this experiment I aim to locally host a simple static site, locally host an LRS, and send an xAPI statement to the LRS.
 
 * Need to have Node.js - v18.14.1 or higher, text editor such as VSCode, can use the Terminal as Astro is accessed through its command-line. interface (CLI).
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
@@ -25,7 +26,7 @@ Site dedicated to helping you understand and implement xAPI (Experience API) [li
 * * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
 * * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
 
-### Questions I have
+**Questions I have**
 -[  ] How to send a statement from the Astro Starlight theme using javascript
 -[  ] Figure out if javascript will be the only way to send the json (xapi statement)
 It seems to only work with Markdown .md and .mdx files and syntax to display the webpages. 
