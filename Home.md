@@ -27,8 +27,8 @@ In this experiment I aim to locally host a simple static site, locally host an L
 * * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
 
 **Questions I have**
--[  ] How to send a statement from the Astro Starlight theme using javascript
--[  ] Figure out if javascript will be the only way to send the json (xapi statement)
+* [  ] How to send a statement from the Astro Starlight theme using javascript
+* [  ] Figure out if javascript will be the only way to send the json (xapi statement)
 It seems to only work with Markdown .md and .mdx files and syntax to display the webpages. 
 
 * * Running the command `npm run build` will build the production site to ./dist/ with full html and Javascript
