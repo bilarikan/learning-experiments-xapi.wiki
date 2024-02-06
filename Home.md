@@ -1,20 +1,20 @@
 In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
 
 # Reading List
-## Astro
-The web framework for content driven site
+**Astro** The web framework for content driven site
 * Home page [link](https://astro.build/)
 * Documentation [link](https://docs.astro.build/en/getting-started/)
 * Astro prerequisites [link](https://docs.astro.build/en/install/auto/)
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
-## xAPI.js
-Communicate over xAPI using JavaScript.
+
+**xAPI.js** Communicate over xAPI using JavaScript.
 * Documentation [link](https://www.xapijs.dev/)
-## TinCanJS 
-JavaScript library for the Experience API (xAPI) (aka Tin Can API)
+
+**TinCanJS** JavaScript library for the Experience API (xAPI) (aka Tin Can API)
 * Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
-## XAPI.com
-Site dedicated to helping you understand and implement xAPI (Experience API) [link](https://xapi.com/)
+
+**XAPI.com**
+* Site dedicated to helping you understand and implement xAPI (Experience API) [link](https://xapi.com/)
 
 
 # Experiment 1
