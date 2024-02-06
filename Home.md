@@ -13,3 +13,8 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
 * * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
 
+## Questions I'll too the answer now
+-[  ] How to send a statement from the Astro Starlight theme using javascript
+-[  ] Figure out if javascript will be the only way to send the json (xapi statement)
+It seems to only work with Markdown .md and .mdx files and syntax to display the webpages. 
+
