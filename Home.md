@@ -128,45 +128,26 @@ docker run -p <local-port>:<container-port> <your-astro-image-name>
 
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
-## Build the LRS Container
-* * Create a file called `Dockerfile` in the root directory for the SQL LRS files, with the following:
+## Run a temporary SQL LRS Container
+* Temporarily run SQL LRS directly from the Docker CLI in its default SQLite configuration and insecure options
 ```
-FROM yetanalytics/lrsql:latest
-
-# custom configuration
-ADD my_lrsql.json              /lrsql/config/lrsql.json
-
-# custom certs
-ADD my_server.key.pem          /lrsql/config/server.key.pem
-ADD my_server.crt.pem          /lrsql/config/server.crt.pem
-ADD my_cacert.pem              /lrsql/config/cacert.pem
-
-# custom authority
-ADD my_authority.json.template /lrsql/config/authority.json.template
-
-EXPOSE 8080
-EXPOSE 8443
-CMD ["/lrsql/bin/run_postgres.sh"]
+docker run \
+    -it \
+    -p 8080:8080 \
+    -e LRSQL_API_KEY_DEFAULT=my_key \
+    -e LRSQL_API_SECRET_DEFAULT=my_secret \
+    -e LRSQL_ADMIN_USER_DEFAULT=my_username \
+    -e LRSQL_ADMIN_PASS_DEFAULT=my_password \
+    -e LRSQL_DB_NAME=db/lrsql.sqlite.db \
+    -v lrsql-db:/lrsql/db \
+    yetanalytics/lrsql:latest
 ```
-An image build with this configuration file will build and run Postgres.
+Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing you to stop the SQL LRS container by interrupting the terminal with Ctrl+C. In production use, `-d` is preferable. 
 
-* Build the SQL LRS docker image 
-```
-docker build -t <your-sqllrs-image-name> .
-```
-This will output an image, which you can run locally or deploy to any platform. I went with `docker build -t sqllrs-server .`  
-
-* Run the image as a local container, with the following command
-```
-docker run -p <local-port>:<container-port> <your-sqllrs-image-name>
-```
-* Replace `<local-port>` with an open port on your machine. Replace `<container-port>` with the port exposed by your Docker container (`8080` in the above examples.). I went with `docker run -p 8080:8080 sqllrs-server.
+* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, 
 
 
 ## Implement the xAPI Statement 
-
-
-## Update the site and container
 
 
 ## Test the xAPI statement transmission
