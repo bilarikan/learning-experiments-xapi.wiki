@@ -20,7 +20,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 # Experiment 1
 In this experiment I aim to locally host a simple static site, locally host an LRS, and send an xAPI statement to the LRS.
 
-* Need to have Node.js - v18.14.1 or higher, text editor such as VSCode, can use the Terminal as Astro is accessed through its command-line. interface (CLI).
+* Need to have Node.js - v18.14.1 or higher, a text editor such as VSCode, and are able to use the Terminal as Astro is accessed through its command-line. interface (CLI).
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 `npm create astro@latest -- --template starlight`
   * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
