@@ -14,9 +14,11 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 **TinCanJS** JavaScript library for the Experience API (xAPI) (aka Tin Can API)
 * Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
 
-**XAPI.com**
-* Site dedicated to helping you understand and implement xAPI (Experience API) [link](https://xapi.com/)
+**XAPI.com** Dedicated to helping you understand and implement xAPI (Experience API) 
+* Home page [link](https://xapi.com/)
 
+**Docker**
+* Documentation [link](https://docs.docker.com/get-docker/)
 
 # Experiment 1
 **Need to have** 
@@ -107,7 +109,7 @@ This will output an image, which you can run locally or deploy to any platform. 
 ```
 docker run -p <local-port>:<container-port> <your-astro-image-name>
 ```
-Replace `<local-port>` with an open port on your machine. Replace `<container-port>` with the port exposed by your Docker container (`8080` in the above examples.). I went with `docker run -p 4321:8080 astro-starlight-documentation-site .` 
+* Replace `<local-port>` with an open port on your machine. Replace `<container-port>` with the port exposed by your Docker container (`8080` in the above examples.). I went with `docker run -p 4321:8080 astro-starlight-documentation-site .` 
 
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
