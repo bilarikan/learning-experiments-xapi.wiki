@@ -31,9 +31,14 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.
 
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
-`npm create astro@latest -- --template starlight`
+```
+npm create astro@latest -- --template starlight
+```
   * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
   * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
+```
+npm run dev
+```
 
 > **Questions I have at the moment**  
 > - [x] The Astro theme seems to only work with Markdown .md and .mdx files and syntax to display the webpages.  
@@ -42,8 +47,13 @@ In this experiment I'll aim to locally host a simple static site, locally host a
 > - [ ] Figure out if javascript will be the only way to send the json (xapi statement)
 
 * Running the command `npm run build` will build the production site to ./dist/ with full html and Javascript
+```
+npm run build
+```
 * Running the command `npm run preview` will let you preview the build locally
-
+```
+npm run preview
+```
 ## Build an NGINX Site Container 
 * Create a file called `Dockerfile` in the project’s root directory, with the following:
 ```
