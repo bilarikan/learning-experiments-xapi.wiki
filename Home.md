@@ -129,7 +129,7 @@ docker run -p <local-port>:<container-port> <your-astro-image-name>
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
 ## Run a temporary SQL LRS Container
-> Feel free to do this steps after implementing the xAPI statement, I originally planned to build and run an insecure SQL LRS container. I later had a few challenges with the certificates and security configurations as I tried to simply 
+> Feel free to do this steps after implementing the xAPI statement, I originally planned to build and run an insecure SQL LRS container. I later had a few challenges with the certificates and security configurations. Rather than take the time to set everything up for this experiment, I decided to go with this temporary running container approach.
 * Temporarily run SQL LRS directly from the Docker CLI in its default SQLite configuration and insecure options
 ```
 docker run \
@@ -145,8 +145,7 @@ docker run \
 ```
 Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing you to stop the SQL LRS container by interrupting the terminal with Ctrl+C. In production use, `-d` is preferable. 
 
-* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, 
-
+* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to http://0.0.0.0:8080/admin to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
 
 ## Implement the xAPI Statement 
 
