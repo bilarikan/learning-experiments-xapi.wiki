@@ -11,5 +11,5 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 `npm create astro@latest -- --template starlight`
 * * When asked where should the project be created enter only `.` as the terminal was already started from the project folder. 
-* * Run the Node Package Manager command `npm run dev` to launch the dev server and view the newly downloaded theme.
+* * Run the Node Package Manager command `npm run dev` to launch the dev server and view the downloaded project from the URL the command will provide.
 
