@@ -26,6 +26,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
 
 # Experiment 1
+In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.
 **Need to have** 
 * Node.js - v18.14.1 or higher.
 * Text editor such as VSCode.
@@ -33,8 +34,6 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Docker installed on your local machine. 
 
 ## Build the site
-In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.
-
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 ```
 npm create astro@latest -- --template starlight
