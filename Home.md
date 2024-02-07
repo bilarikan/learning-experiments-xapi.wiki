@@ -1,6 +1,8 @@
 In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
 > The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
+>  
 > Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission techstack.  
+>  
 > In the next experiment, I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (webpage, script, execution, receipt).
 
 # Reading List
