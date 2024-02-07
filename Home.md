@@ -14,6 +14,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * XAPI.com Helping you understand and implement xAPI [link](https://xapi.com/)
 * ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
 * xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
+* Large list of xAPI resources by Jason Haag [link](https://veracity.it/xapi_developer_ultimate_resource_list) 
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
