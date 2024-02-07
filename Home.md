@@ -155,8 +155,9 @@ Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing
 * After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to `http://localhost:8080/admin` or `http://localhost:8080/admin` to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
 
 ## Implement the xAPI Statement 
+I decided to create an external script file that will be included in the index.mdx file of the Astro project, and be included in the index.html file after building the project. **Hopefully**.
 * Create a script file in the `public` folder of the Astro project. I went with `xapiscript.js`
-* Prepare the script that will 
+* Prepare the script that will be included i 
 
 
 ## Test the xAPI statement transmission
