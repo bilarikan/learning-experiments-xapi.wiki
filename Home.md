@@ -143,6 +143,7 @@ docker run \
     -e LRSQL_ADMIN_USER_DEFAULT=my_username \
     -e LRSQL_ADMIN_PASS_DEFAULT=my_password \
     -e LRSQL_DB_NAME=db/lrsql.sqlite.db \
+    -e LRSQL_ALLOW_ALL_ORIGINS=true \
     -v lrsql-db:/lrsql/db \
     yetanalytics/lrsql:latest
 ```
