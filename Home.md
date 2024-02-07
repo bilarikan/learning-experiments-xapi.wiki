@@ -24,6 +24,7 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Github [link](https://github.com/yetanalytics/lrsql)
 * Overview [link](https://github.com/yetanalytics/lrsql/blob/main/doc/overview.md)
 * Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
+* Configuration Variables [link](https://github.com/yetanalytics/lrsql/blob/main/doc/env_vars.md)
 
 **xAPI Specification** 
 * Github [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
