@@ -1,4 +1,6 @@
 In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
+> The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.
+> I did improve my knowledge of the xAPI pipeline though. And have a nearly complete xAPI statement transmission techstack.
 
 # Reading List
 **Astro** The web framework for content driven sites
@@ -147,10 +149,10 @@ docker run \
 ```
 Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing you to stop the SQL LRS container by interrupting the terminal with Ctrl+C. In production use, `-d` is preferable. 
 
-* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to http://0.0.0.0:8080/admin to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
+* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to `http://localhost:8080/admin` or `http://localhost:8080/admin` to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
 
 ## Implement the xAPI Statement 
-
+* Create a script file in the `public` folder of the Astro project
 
 ## Test the xAPI statement transmission
 
