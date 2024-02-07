@@ -8,14 +8,12 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
 * Build an Astro site with Docker [link](https://docs.astro.build/en/recipes/docker/)
 
-**xAPI.js** Communicate over xAPI using JavaScript
-* Documentation [link](https://www.xapijs.dev/)
-
-**TinCanJS** JavaScript library for the Experience API (xAPI) (aka Tin Can API)
-* Documentation [link](https://rusticisoftware.github.io/TinCanJS/)
-
-**XAPI.com** Dedicated to helping you understand and implement xAPI (Experience API) 
-* Home page [link](https://xapi.com/)
+**xAPI**
+* xAPI.js Communicate over xAPI using JavaScript [link](https://www.xapijs.dev/)
+* TinCanJS JavaScript library for xAPI [link](https://rusticisoftware.github.io/TinCanJS/)
+* XAPI.com Helping you understand and implement xAPI [link](https://xapi.com/)
+* ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
+* xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
