@@ -274,4 +274,5 @@ Unfortunately, nothing seemed to show up in the LRS admin console and I haven't 
 - [ ] Understand how to correctly implement a script to transmit a xAPI statement to an SQL LRS
 - [ ] Understand how to effectively trace and debug in this context  
   
-There's of course so much more to learn in my xAPI journey, but these are highlights I should definitely include in the next experiment.
+There's of course so much more to learn in my xAPI journey, but these are highlights I should definitely include in the next experiment.  
+Repository for this experiment can be found [here](https://github.com/bilarikan/learning-experiments-xapi/tree/exp/static-site-statement)
