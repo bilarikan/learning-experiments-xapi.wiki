@@ -1,15 +1,5 @@
+# Purpose
 In this wiki you'll find the learning experiments I've used to further my expertise with xAPI.
-
-
-**Goal**  
-In this xAPI Learning Experiment my aim is to create a small test tech-stack that can help in practicing the crafting, transmission, and receipt confirmation of an xAPI statement from a plain webpage to an LRS.
-> **Outcome**  
-> The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
-> Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.  
->  
-> **Next experiment**  
-> I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).  
-> I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.
 
 # Reading List
 **Astro** The web framework for content driven sites
