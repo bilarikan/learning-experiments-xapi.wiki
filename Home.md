@@ -1,11 +1,11 @@
 **Goal**  
-In the learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
+In this learning-experiments-xapi wiki, you will find the research, readings, and notes used in the experiments I've used to learn about xAPI.
 > **Outcome**  
 > The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
-> Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission techstack.  
+> Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.  
 >  
 > **Next experiment**  
-> I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, receipt)  
+> I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).  
 > I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.
 
 # Reading List
@@ -160,7 +160,56 @@ Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing
 ## Implement the xAPI Statement 
 I decided to create an external script file that will be included in the index.mdx file of the Astro project, and be included in the index.html file after building the project. **Hopefully**.
 * Create a script file in the `public` folder of the Astro project. I went with `xapiscript.js`
-* Prepare the script that will be included i 
+* Prepare the script that will transmit the xAPI statement, this will go into the script file just created
+```
+document.addEventListener('DOMContentLoaded', (event) => {
+    const statement = {
+        "actor": {
+            "name": "John Doe",
+            "mbox": "mailto:john.doe@example.com"
+        },
+        "verb": {
+            "id": "http://adlnet.gov/expapi/verbs/attended",
+            "display": {"en-US": "attended"}
+        },
+        "object": {
+            "id": "http://exampledocs.com/your-page",
+            "definition": {
+                "name": {"en-US": "ExampleDocs Page"},
+                "description": {"en-US": "A page visited by the user."}
+            }
+        }
+    };
+
+    // LRS endpoint
+    const endpoint = 'http://localhost:8080/data/xAPI/statements';
+    
+    // Included for testing only
+    const apiKey = 'my_key';
+    const apiSecret = 'my_secret';
+
+    const authHeader = 'Basic ' + btoa(`${apiKey}:${apiSecret}`);
+
+    fetch(endpoint, {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            'Authorization': authHeader,
+            'X-Experience-API-Version': '1.0.3'
+        },
+        body: JSON.stringify(statement),
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.json();
+    })
+    .then(data => console.log('xAPI statement sent successfully:', data))
+    .catch((error) => console.error('Error sending xAPI statement:', error));
+});
+```
+
 
 
 ## Test the xAPI statement transmission
