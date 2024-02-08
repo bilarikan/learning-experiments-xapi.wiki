@@ -1,3 +1,6 @@
+In this wiki you'll find the learning experiments I've used to further my expertise with xAPI.
+
+
 **Goal**  
 In this xAPI Learning Experiment my aim is to create a small test tech-stack that can help in practicing the crafting, transmission, and receipt confirmation of an xAPI statement from a plain webpage to an LRS.
 > **Outcome**  
