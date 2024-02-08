@@ -219,7 +219,7 @@ Front matter
 
 Content
 ```
-* I went with the index page, hoping to have the script when the page is visited. So my index.mdx file looks like this:
+* I went with the index page, hoping to have the script run when the page is visited. So my index.mdx file looks like this:
 ```
 ---
 
@@ -275,6 +275,10 @@ docker run \
     -v lrsql-db:/lrsql/db \
     yetanalytics/lrsql:latest
 ```
+* Build and preview the test site
+
+* 
+
 
 ## Test the xAPI statement transmission
 
