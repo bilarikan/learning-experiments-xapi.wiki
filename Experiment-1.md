@@ -246,7 +246,7 @@ docker run \
     yetanalytics/lrsql:latest
 ```
 
-## Test the xAPI statement transmission
+# Test the xAPI statement transmission
 * Build and preview the test site with `npm run build` and `npm run preview` in the terminal.
 * Start the temporary LRS by running the container
 ```
