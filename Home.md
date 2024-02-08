@@ -5,7 +5,9 @@ In the learning-experiments-xapi wiki, you will find the research, readings, and
 >  
 > Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission techstack.  
 >  
-> In the next experiment, I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (webpage, script, execution, receipt).
+> **Next experiment**  
+> I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, receipt)  
+> I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.
 
 # Reading List
 **Astro** The web framework for content driven sites
