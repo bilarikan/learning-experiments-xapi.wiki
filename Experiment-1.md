@@ -1,4 +1,4 @@
-**Goal**  
+#Goal
 In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.  
 > **Outcome**  
 > The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
@@ -267,6 +267,7 @@ docker run \
 * Navigating the the main and the documentation pages back and forth, _**should**_ initiate the script on the index page.
 * Confirm receipt of the statement on the LRS Monitor or Statement Browser tabs of the LRS admin console.
 
+#Results
 Unfortunately, nothing seemed to show up in the LRS admin console and I haven't build up the skillset to trace and debug in this context. With time running out, I'll end the experiment here as a goal failure but learning success.  
 **Objectives I'll shift over the the next experiment**  
 - [ ] Understand how to include a script in an Astro framework's index.mdx and have it included correctly after the build
