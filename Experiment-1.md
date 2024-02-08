@@ -275,7 +275,7 @@ docker run \
     -v lrsql-db:/lrsql/db \
     yetanalytics/lrsql:latest
 ```
-* Build and preview the test site
+* Build and preview the test site with `npm run build` and `npm run preview` in the terminal.
 
 * 
 
