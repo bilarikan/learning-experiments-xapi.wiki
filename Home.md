@@ -9,22 +9,24 @@ In this wiki you'll find the learning experiments I've used to further my expert
 * Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
 * Build an Astro site with Docker [link](https://docs.astro.build/en/recipes/docker/)
 
-**xAPI**
+**xAPI** The Experience API (or xAPI) is a new specification for learning technology that makes it possible to collect data about the wide range of experiences a person has (online and offline).  
 * xAPI.js Communicate over xAPI using JavaScript [link](https://www.xapijs.dev/)
 * TinCanJS JavaScript library for xAPI [link](https://rusticisoftware.github.io/TinCanJS/)
 * XAPI.com Helping you understand and implement xAPI [link](https://xapi.com/)
 * ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
+* xAPI specification [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
 * xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
 * Large list of xAPI resources by Jason Haag [link](https://veracity.it/xapi_developer_ultimate_resource_list) 
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
 
-**SQL LRS** A Learning Record Store (LRS) is a persistent store for xAPI statements and associated attachments and documents
+**SQL LRS** The Apache 2.0 open source xAPI Learning Record Store from Yet Analytics  
 * Github [link](https://github.com/yetanalytics/lrsql)
 * Overview [link](https://github.com/yetanalytics/lrsql/blob/main/doc/overview.md)
 * Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
 * Configuration Variables [link](https://github.com/yetanalytics/lrsql/blob/main/doc/env_vars.md)
 
-**xAPI Specification** 
-* Github [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
+**PostHog** A site analytics platform
+* Documentation [Link](https://posthog.com/tutorials/astro-analytics)
+
