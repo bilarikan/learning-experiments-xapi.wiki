@@ -125,7 +125,7 @@ docker run \
 ```
 Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing you to stop the SQL LRS container by interrupting the terminal with Ctrl+C. In production use, `-d` is preferable. 
 
-* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to `http://localhost:8080/admin` or `http://localhost:8080/admin` to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
+* After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to `http://0.0.0.0:8080/admin` or `http://localhost:8080/admin` to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
 
 ## Implement the xAPI Statement 
 I decided to create an external script file that will be included in the index.mdx file of the Astro project, and be included in the index.html file after building the project. **Hopefully**.
@@ -245,11 +245,30 @@ docker run \
     -v lrsql-db:/lrsql/db \
     yetanalytics/lrsql:latest
 ```
-* Build and preview the test site with `npm run build` and `npm run preview` in the terminal.
-
-* 
-
 
 ## Test the xAPI statement transmission
+* Build and preview the test site with `npm run build` and `npm run preview` in the terminal.
+* Start the temporary LRS by running the container
+```
+docker run \
+    -it \
+    -p 8080:8080 \
+    -e LRSQL_API_KEY_DEFAULT=my_key \
+    -e LRSQL_API_SECRET_DEFAULT=my_secret \
+    -e LRSQL_ADMIN_USER_DEFAULT=my_username \
+    -e LRSQL_ADMIN_PASS_DEFAULT=my_password \
+    -e LRSQL_DB_NAME=db/lrsql.sqlite.db \
+    -e LRSQL_ALLOW_ALL_ORIGINS=true \
+    -v lrsql-db:/lrsql/db \
+    yetanalytics/lrsql:latest
+```
+* Sign into the LRS admin console by visiting `http://localhost:8080/admin` and login details `my_username` and `my_password`.
+* Visit webpage `http://localhost:4321`.
+* Navigating the the main and the documentation pages back and forth, _**should**_ initiate the script on the index page.
+* Confirm receipt of the statement on the LRS Monitor or Statement Browser tabs of the LRS admin console.
 
-
+Unfortunately, nothing seemed to show up in the LRS admin console and I haven't build up the skillset to trace and debug in this context. With time running out, I'll end the experiment here as a goal failure but learning success.  
+**A few **  
+- [ ] 
+- [ ] 
+- [ ] 
