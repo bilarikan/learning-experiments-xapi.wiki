@@ -1,5 +1,5 @@
 **Goal**  
-In this xAPI Learning Experiment my aim is to create a small test tech-stack that can help in practicing the crafting, transmission, and receipt confirmation of an xAPI statement from a plain webpage to an LRS.
+In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.  
 > **Outcome**  
 > The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
 > Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.  
@@ -8,37 +8,7 @@ In this xAPI Learning Experiment my aim is to create a small test tech-stack tha
 > I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).  
 > I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.
 
-# Reading List
-**Astro** The web framework for content driven sites
-* Home page [link](https://astro.build/)
-* Documentation [link](https://docs.astro.build/en/getting-started/)
-* Astro prerequisites [link](https://docs.astro.build/en/install/auto/)
-* Starlight theme for Astro [link](https://github.com/withastro/starlight/tree/main/examples/basics)
-* Build an Astro site with Docker [link](https://docs.astro.build/en/recipes/docker/)
-
-**xAPI**
-* xAPI.js Communicate over xAPI using JavaScript [link](https://www.xapijs.dev/)
-* TinCanJS JavaScript library for xAPI [link](https://rusticisoftware.github.io/TinCanJS/)
-* XAPI.com Helping you understand and implement xAPI [link](https://xapi.com/)
-* ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
-* xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
-* Large list of xAPI resources by Jason Haag [link](https://veracity.it/xapi_developer_ultimate_resource_list) 
-
-**Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
-* Documentation [link](https://docs.docker.com/get-docker/)
-
-**SQL LRS** A Learning Record Store (LRS) is a persistent store for xAPI statements and associated attachments and documents
-* Github [link](https://github.com/yetanalytics/lrsql)
-* Overview [link](https://github.com/yetanalytics/lrsql/blob/main/doc/overview.md)
-* Docker image [link](https://github.com/yetanalytics/lrsql/blob/main/doc/docker.md)
-* Configuration Variables [link](https://github.com/yetanalytics/lrsql/blob/main/doc/env_vars.md)
-
-**xAPI Specification** 
-* Github [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
-
-# Experiment 1
-In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.  
-**Need to have** 
+**Prerequisites** 
 * Node.js - v18.14.1 or higher.
 * Text editor such as VSCode.
 * Know how to use the Terminal, as Astro is accessed through its command-line. interface (CLI).
