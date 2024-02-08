@@ -272,4 +272,5 @@ Unfortunately, nothing seemed to show up in the LRS admin console and I haven't 
 - [ ] Understand how to include a script in an Astro framework's index.mdx and have it included correctly after the build
 - [ ] Understand how to correctly implement a script to transmit a xAPI statement to an SQL LRS
 - [ ] Understand how to effectively trace and debug in this context  
+  
 There's of course so much more to learn in my xAPI journey, but these are highlights I should definitely include in the next experiment.
