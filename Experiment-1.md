@@ -14,7 +14,7 @@ In this experiment I'll aim to locally host a simple static site, locally host a
 * Know how to use the Terminal, as Astro is accessed through its command-line. interface (CLI).
 * Docker installed on your local machine. 
 
-## Build the site
+# Build the site
 * Open the terminal from the folder where the project will be stored, and run the following command to create a Astro project using the starlight theme. 
 ```
 npm create astro@latest -- --template starlight
@@ -39,7 +39,7 @@ npm run build
 ```
 npm run preview
 ```
-## Build an NGINX Site Container 
+# Build the NGINX Site Container 
 * Create a file called `Dockerfile` in the project’s root directory, with the following:
 ```
 FROM node:lts AS build
@@ -108,7 +108,7 @@ docker run -p <local-port>:<container-port> <your-astro-image-name>
 
 * You should be able to access the site at `http://localhost:<local-port>`. I my case `http://localhost:4321`.
 
-## Run a temporary SQL LRS Container
+# Run a temporary SQL LRS Container
 > Feel free to do this steps after implementing the xAPI statement, I originally planned to build and run an insecure SQL LRS container. I later had a few challenges with the certificates and security configurations. Rather than take the time to set everything up for this experiment, I decided to go with this temporary running container approach.
 * Temporarily run SQL LRS directly from the Docker CLI in its default SQLite configuration and insecure options
 ```
@@ -127,7 +127,7 @@ Note the `-it` option gives a pseudo-TTY and attaches to the container, allowing
 
 * After the SQL LRS and a `Yet Analytics SQL LRS` logo is shown in the terminal, navigate to `http://0.0.0.0:8080/admin` or `http://localhost:8080/admin` to access the UI. Using the username and password set in the run command `my_username` and `my_password`.
 
-## Implement the xAPI Statement 
+# Implement the xAPI Statement 
 I decided to create an external script file that will be included in the index.mdx file of the Astro project, and be included in the index.html file after building the project. **Hopefully**.
 * Create a script file in the `public` folder of the Astro project. I went with `xapiscript.js`
 * Prepare the script that will transmit the xAPI statement, this will go into the script file just created
