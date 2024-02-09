@@ -13,7 +13,7 @@ In this wiki you'll find the learning experiments I've used to further my expert
 * xAPI.js Communicate over xAPI using JavaScript [link](https://www.xapijs.dev/)
 * TinCanJS JavaScript library for xAPI [link](https://rusticisoftware.github.io/TinCanJS/)
 * XAPI.com Helping you understand and implement xAPI [link](https://xapi.com/)
-* ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
+* ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/)
 * xAPI specification [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
 * xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
 * cmi5 specification [link](https://adlnet.gov/projects/cmi5-specification/)
