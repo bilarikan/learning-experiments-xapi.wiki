@@ -16,6 +16,7 @@ In this wiki you'll find the learning experiments I've used to further my expert
 * ADL xAPI Experience API (xAPI) Standard [link](https://adlnet.gov/projects/xapi/
 * xAPI specification [link](https://github.com/adlnet/xAPI-Spec/blob/master/xAPI-Communication.md#datatransfer)
 * xAPI 2.0 specification, documentation, and source code [link](https://opensource.ieee.org/xapi/about)
+* cmi5 specification [link](https://adlnet.gov/projects/cmi5-specification/)
 * Large list of xAPI resources by Jason Haag [link](https://veracity.it/xapi_developer_ultimate_resource_list) 
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
