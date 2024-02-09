@@ -22,6 +22,7 @@ In this wiki you'll find the learning experiments I've used to further my expert
 * xAPI launch [link](https://github.com/adlnet/xapi-launch?tab=readme-ov-file#the-xapi-launch-algorithm)
 * xaAPI wrapper [link](https://github.com/adlnet/xAPIWrapper)
 * Intro to Developing Web-based xAPI Content [link](https://github.com/adlnet/Intro-to-Developing-Web-based-xAPI-Content)
+* xAPI wrapper 1.11.0 reference [link](https://adlnet.github.io/xAPIWrapper/#xapiwrapper)
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
