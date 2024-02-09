@@ -19,6 +19,8 @@ In this wiki you'll find the learning experiments I've used to further my expert
 * cmi5 specification [link](https://adlnet.gov/projects/cmi5-specification/)
 * cmi5 best practice guide [link](https://adlnet.gov/assets/uploads/cmi5%20Best%20Practices%20Guide%20-%20From%20Conception%20to%20Conformance.pdf)
 * Large list of xAPI resources by Jason Haag [link](https://veracity.it/xapi_developer_ultimate_resource_list) 
+* xAPI launch [link](https://github.com/adlnet/xapi-launch?tab=readme-ov-file#the-xapi-launch-algorithm)
+* xaAPI wrapper [link](https://github.com/adlnet/xAPIWrapper)
 
 **Docker** Provides the ability to package and run an application in a loosely isolated environment called a container
 * Documentation [link](https://docs.docker.com/get-docker/)
