@@ -1,8 +1,8 @@
 # Goal
 In this experiment I'll aim to locally host a simple static site, locally host an LRS, implement the transmission of an xAPI statement to one of the static site button selections, and confirm the xAPI statement is sent to the LRS.  
 > **Outcome**  
-> The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.  
-> Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.  
+> ~The experiment failed at the end, as I was not able to confirm transmission of the xAPI statement to the LRS.~  
+> ~Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.~  
 >  
 > **Next experiment**  
 > I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).  
