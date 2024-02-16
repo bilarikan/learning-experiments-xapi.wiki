@@ -10,6 +10,8 @@ In this experiment I'll aim to locally host a simple static site, locally host a
 > **Next experiment**  
 > ~I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).~  
 > ~I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.~
+>   
+> With an xAPI statement being transmitted successfully, there isn't an immediate need for the dig deeper into tracing or debugging the Astro and SQL LRS stacks. We'll move onto locally hosting an LMS, to implement transmission of xAPI statements to an LRS.
 
 **Prerequisites** 
 * Node.js - v18.14.1 or higher.
