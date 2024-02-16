@@ -5,7 +5,8 @@ In this experiment I'll aim to locally host a simple static site, locally host a
 > ~Though, I did improve my knowledge of the xAPI pipeline, and have a nearly complete xAPI statement transmission tech-stack.~  
 >   
 > Thanks to a friendly front-end dev pointing out the correct endpoint for the script, the xAPI statement was sent and received successfully!  
-> The current endpoint [here](https://github.com/bilarikan/learning-experiments-xapi/blob/exp/static-site-statement/astro/public/xapiscript.js#L23) `` should have been `http://localhost:8080/xapi/statements`.
+> The current endpoint [here](https://github.com/bilarikan/learning-experiments-xapi/blob/exp/static-site-statement/astro/public/xapiscript.js#L23) `http://localhost:8080/data/xAPI/statements` should have been `http://localhost:8080/xapi/statements`.
+>   
 > **Next experiment**  
 > ~I'll need to take a closer look and learn more about each of the parts involved in the xAPI statement's transmission (script, execution, json transmission, receipt).~  
 > ~I'll need to improve my front-end development knowledge of how the Astro framework islands and builds work, to know how to best include the script on the built page. Or change over to a simpler basic page to reduce the additional learning required.~
