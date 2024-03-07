@@ -10,7 +10,7 @@ Analysis of existing systems and measurement methods, with a brief look into the
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
-**1. xAPI from Static Webpage**  
+**1. Static Site Statement**  
 Create and configure a static webpage using the Astro framework to send xAPI statements based on user interactions to a testing endpoint.
 
 **2. xAPI from LMS**  
