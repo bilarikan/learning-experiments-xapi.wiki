@@ -10,6 +10,8 @@ Analysis of existing systems and measurement methods, with a brief look into the
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
+This section outlines the key milestones for the project, each representing a critical phase in the development and implementation process. The milestones cover everything from the initial setup and integration of technologies like xAPI, LMS, DAP, and BI tools, to the creation of fictional content for testing, and finally, to comprehensive system testing.
+
 **1. Static Site Statement**  
 Create and configure a static webpage using the Astro framework to send xAPI statements based on user interactions to a testing endpoint.
 
