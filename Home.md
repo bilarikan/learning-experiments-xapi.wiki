@@ -6,22 +6,6 @@ It will involve the learning of xAPI functionality, evaluating how it integrates
 # Current Landscape of the project scenario
 Analysis of existing systems and measurement methods, with a brief look into the challenges and limitations with the current approach.
 
-+----------------+    +-----------------------+    +------------------+
-| Community Forum |    | Marketing Campaign Pages |    | LMS Activity    |
-+----------------+    +-----------------------+    +---------||-------+
-                                                                   ||
-+----------------+                                                 || xAPI Statements
-| Documentation Pages |                                         || ----------------> +-----+
-+----------------+                                                 ||                                 | LRS |
-                                                                   ||                                  +-----+
-+------------------+                                                ||
-| Product Telemetry |                                               ||
-+------------------+    +--------------+                     +------------+
-                         | BI Reporting     |                     | Data Modeling |
-                         +--------------+                     +------------+
-
-
-
 # Proposed approach to the project scenario
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
