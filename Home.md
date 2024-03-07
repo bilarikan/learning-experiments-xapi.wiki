@@ -3,13 +3,30 @@ This [repository](https://github.com/bilarikan/learning-experiments-xapi/branche
   
 It will involve the learning of xAPI functionality, evaluating how it integrates with various platform architectures, and determining practices for reporting the data. It will also cover the identification of effective measurement methods and visualization practices to complete this process. The project encompasses a full cycle of implementation, testing, integration, and confirmation of the successful implementation and insightful data represented to visualize how a browser-based application could measure customer enablement.
 
-# Current Landscape 
+# Current Landscape of the project scenario
 Analysis of existing systems and measurement methods, with a brief look into the challenges and limitations with the current approach.
 
-# Proposed approach
+flowchart TB
+    c1-->a2
+    subgraph one
+    a1-->a2
+    end
+    subgraph two
+    b1-->b2
+    end
+    subgraph three
+    c1-->c2
+    end
+    one --> two
+    three --> two
+    two --> c2
+
+
+
+# Proposed approach to the project scenario
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
-# Milestones
+# Initial Milestones Established
 This section outlines the key milestones for the project, each representing a critical phase in the development and implementation process. The milestones cover everything from the initial setup and integration of technologies like xAPI, LMS, DAP, and BI tools, to the creation of fictional content for testing, and finally, to comprehensive system testing.
 
 **1. Static Site Statement**  
