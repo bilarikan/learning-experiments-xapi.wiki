@@ -10,46 +10,50 @@ Analysis of existing systems and measurement methods, with a brief look into the
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
-1. Sending xAPI Statements from a Static Webpage
-Generating and transmitting xAPI data based on user interactions on a static webpage.
-2. xAPI Integration with Learning Management System (LMS)
-Capturing and sending xAPI statements from learning content hosted on an LMS.
-3. xAPI Data Capture from a Digital Adoption Platform (DAP) in an Accounting Application
-Implementing xAPI statement transmission from a DAP within an accounting software.
-4. Learning Record Store (LRS) Implementation
+### 1. xAPI from Static Webpage
+Create and configure a static webpage using the Astro framework to send xAPI statements based on user interactions to a testing endpoint.
 
-Setting up an LRS to store, retrieve, and manage xAPI data.
-Business Intelligence (BI) Tool Implementation
+### 2. xAPI from LMS
+Set up Moodle as the Learning Management System, incorporating xAPI to track and report on learning activities, and ensure correct data transmission to an LRS.
 
-Integrating a BI tool to analyze and visualize xAPI data insights.
-Formulating the Measurement Strategy and Key Performance Indicators (KPIs)
+### 3. xAPI from DAP
+Integrate Pendo with Akaunting to track user interactions, configuring it to generate and send xAPI statements for engagement analytics.
 
-Identifying appropriate metrics and KPIs to evaluate customer engagement and learning outcomes.
-Developing the Data Model and Data Collection Architecture
+### 4. LRS Setup
+Install and configure an SQL-based Learning Record Store (LRS) to receive, store, and manage xAPI statements from various sources.
 
-Establishing a structured approach for data modeling and collection to support analysis and reporting.
-Selection of Application Segment for a Hypothetical Usage Scenario
+### 5. BI Tool Setup
+Select and configure a Business Intelligence (BI) tool to connect with the SQL LRS for data analysis and visualization through dashboards.
 
-Identifying a section of the application to simulate customer usage and engagement measurement.
-Development of Fictional LMS Course Content for xAPI Integration
+### 6. Measurement Strategy & KPIs
+Identify and document key metrics and KPIs relevant to customer engagement and learning outcomes, planning their visualization and ongoing tracking.
 
-Creating course content within the LMS that transmits xAPI statements or exploring the most suitable reporting format.
-Creation of Fictional Documentation/Knowledgebase Article for xAPI Reporting
+### 7. Data Model & Collection
+Develop a comprehensive data model supporting the project's measurement strategy, and implement mechanisms for data collection across all systems.
 
-Developing content for a webpage that either sends xAPI statements or identifies the optimal reporting format.
-Building Fictional Community Forum Content for xAPI Data Capture
+### 8. Application Segment for Scenario
+Choose a segment of Akaunting for a fictional scenario, setting up user interaction tracking and xAPI reporting for customer usage measurement.
 
-Generating content for a community forum on a webpage that utilizes xAPI for data capture or determines the best reporting approach.
-Integration and Validation of xAPI Statements and Data Formats with LRS
+### 9. Fictional LMS Course Content
+Create course content within Moodle that includes xAPI activities, focusing on Akaunting use, and test for correct xAPI data generation and sending.
 
-Ensuring diverse xAPI statements and other data formats are accurately transmitted to and managed by the LRS.
-BI Tool and Data Model Integration
+### 10. Fictional Documentation Article
+Develop a documentation article on an Astro-based page, designed to send xAPI statements for reader interactions, relevant to project goals.
 
-Merging analytical capabilities of the BI tool with the structured data model for enriched insights.
-Comprehensive Functionality Testing
+### 11. Fictional Video Enablement Content
+Produce video content for the documentation page to enhance user enablement, incorporating xAPI tracking for interaction analysis.
 
-Conducting thorough tests to validate the complete functionality of the system, ensuring all components work harmoniously to track and analyze customer engagement.
+### 12. Fictional DAP Onboarding Content
+Design and implement onboarding content within Pendo for the Akaunting product, configuring xAPI tracking for user interaction insights.
 
+### 13. LRS Data Integration
+Ensure all data sources (webpage, LMS, DAP) are correctly configured and integrated to send xAPI statements to the SQL LRS, conducting tests for data flow accuracy.
+
+### 14. BI Integration & Data Model
+Complete the integration of the BI tool with the LRS, ensuring data accuracy in dashboards and reports, and refine the data model based on initial insights.
+
+### 15. System Testing
+Conduct thorough testing of all systems and integrations to validate the reliability and accuracy of data capture, reporting, and the effectiveness of the measurement strategy.
 
 # Reading List
 **Astro** The web framework for content driven sites
