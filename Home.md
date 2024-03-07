@@ -10,7 +10,45 @@ Analysis of existing systems and measurement methods, with a brief look into the
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
+1. Sending xAPI Statements from a Static Webpage
+Generating and transmitting xAPI data based on user interactions on a static webpage.
+2. xAPI Integration with Learning Management System (LMS)
+Capturing and sending xAPI statements from learning content hosted on an LMS.
+3. xAPI Data Capture from a Digital Adoption Platform (DAP) in an Accounting Application
+Implementing xAPI statement transmission from a DAP within an accounting software.
+4. Learning Record Store (LRS) Implementation
 
+Setting up an LRS to store, retrieve, and manage xAPI data.
+Business Intelligence (BI) Tool Implementation
+
+Integrating a BI tool to analyze and visualize xAPI data insights.
+Formulating the Measurement Strategy and Key Performance Indicators (KPIs)
+
+Identifying appropriate metrics and KPIs to evaluate customer engagement and learning outcomes.
+Developing the Data Model and Data Collection Architecture
+
+Establishing a structured approach for data modeling and collection to support analysis and reporting.
+Selection of Application Segment for a Hypothetical Usage Scenario
+
+Identifying a section of the application to simulate customer usage and engagement measurement.
+Development of Fictional LMS Course Content for xAPI Integration
+
+Creating course content within the LMS that transmits xAPI statements or exploring the most suitable reporting format.
+Creation of Fictional Documentation/Knowledgebase Article for xAPI Reporting
+
+Developing content for a webpage that either sends xAPI statements or identifies the optimal reporting format.
+Building Fictional Community Forum Content for xAPI Data Capture
+
+Generating content for a community forum on a webpage that utilizes xAPI for data capture or determines the best reporting approach.
+Integration and Validation of xAPI Statements and Data Formats with LRS
+
+Ensuring diverse xAPI statements and other data formats are accurately transmitted to and managed by the LRS.
+BI Tool and Data Model Integration
+
+Merging analytical capabilities of the BI tool with the structured data model for enriched insights.
+Comprehensive Functionality Testing
+
+Conducting thorough tests to validate the complete functionality of the system, ensuring all components work harmoniously to track and analyze customer engagement.
 
 
 # Reading List
