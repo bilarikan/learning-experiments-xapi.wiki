@@ -1,11 +1,13 @@
 # Purpose
-This [repository](https://github.com/bilarikan/learning-experiments-xapi/branches), [wiki](https://github.com/bilarikan/learning-experiments-xapi/wiki), and [plan](https://github.com/users/bilarikan/projects/3) are designed as an educational project focused on utilizing xAPI to visualize how a browser-based application measures customer enablement. 
+This [repository](https://github.com/bilarikan/learning-experiments-xapi/branches), [wiki](https://github.com/bilarikan/learning-experiments-xapi/wiki), and [plan](https://github.com/users/bilarikan/projects/3) are designed as an educational project focused on utilizing xAPI to visualize how a browser-based application measures customer enablement.  
+  
+It will involve the learning of xAPI functionality, evaluating how it integrates with various platform architectures, and determining practices for reporting the data. It will also cover the identification of effective measurement methods and visualization practices to complete this process. The project encompasses a full cycle of implementation, testing, integration, and confirmation of the successful implementation and insightful data represented to visualize how a browser-based application could measure customer enablement.
 
 # Current Landscape 
 Analysis of existing systems and measurement methods, with a brief look into the challenges and limitations with the current approach.
 
 # Proposal
-Introduction to the proposed solution for aligning aligning the different systems into a common platform.
+Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
 
