@@ -6,23 +6,6 @@ It will involve the learning of xAPI functionality, evaluating how it integrates
 # Current Landscape of the project scenario
 Analysis of existing systems and measurement methods, with a brief look into the challenges and limitations with the current approach.
 
-flowchart TB
-    c1-->a2
-    subgraph one
-    a1-->a2
-    end
-    subgraph two
-    b1-->b2
-    end
-    subgraph three
-    c1-->c2
-    end
-    one --> two
-    three --> two
-    two --> c2
-
-
-
 # Proposed approach to the project scenario
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
