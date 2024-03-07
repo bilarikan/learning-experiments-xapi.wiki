@@ -1,5 +1,9 @@
 # Purpose
-In this wiki you'll find the learning experiments I've used to further my expertise with xAPI.
+This [repository](https://github.com/bilarikan/learning-experiments-xapi/branches, [wiki](https://github.com/bilarikan/learning-experiments-xapi/wiki), and [plan](https://github.com/users/bilarikan/projects/3) are designed as an educational project focused on utilizing xAPI to visualize how a browser-based application measures customer enablement. 
+
+# Current Landscape 
+
+
 
 # Reading List
 **Astro** The web framework for content driven sites
