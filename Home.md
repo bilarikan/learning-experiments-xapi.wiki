@@ -6,7 +6,7 @@ It will involve the learning of xAPI functionality, evaluating how it integrates
 # Current Landscape 
 Analysis of existing systems and measurement methods, with a brief look into the challenges and limitations with the current approach.
 
-# Proposal
+# Proposed approach
 Introduction to the proposed solution for aligning the different systems into a common platform.
 
 # Milestones
