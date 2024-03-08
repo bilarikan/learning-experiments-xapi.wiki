@@ -14,50 +14,35 @@ The proof of concept is designed to automate the aggregation and implement a dat
 # Initial Milestones Established
 This section outlines the key milestones for the project, each representing a critical phase in the development and implementation process. The milestones cover everything from the initial setup and integration of technologies like xAPI, LMS, DAP, and BI tools, to the creation of fictional content for testing, and finally, to comprehensive system testing.
 
-**1. Static Site Statement**  
-Create and configure a static webpage using the Astro framework to send xAPI statements based on user interactions to a testing endpoint.
+- **1. Static Site Statement**: Create and configure a static webpage using the Astro framework to send xAPI statements based on user interactions to a testing endpoint.
 
-**2. xAPI from LMS**  
-Set up Moodle as the Learning Management System, incorporating xAPI to track and report on learning activities, and ensure correct data transmission to an LRS.
+- **2. xAPI from LMS**: Set up Moodle as the Learning Management System, incorporating xAPI to track and report on learning activities, and ensure correct data transmission to an LRS.
 
-**3. xAPI from DAP**  
-Integrate Pendo with Akaunting to track user interactions, configuring it to generate and send xAPI statements for engagement analytics.
+- **3. xAPI from DAP**: Integrate Pendo with Akaunting to track user interactions, configuring it to generate and send xAPI statements for engagement analytics.
 
-**4. LRS Setup**  
-Install and configure an SQL-based Learning Record Store (LRS) to receive, store, and manage xAPI statements from various sources.
+- **4. LRS Setup**: Install and configure an SQL-based Learning Record Store (LRS) to receive, store, and manage xAPI statements from various sources.
 
-**5. BI Tool Setup**  
-Select and configure a Business Intelligence (BI) tool to connect with the SQL LRS for data analysis and visualization through dashboards.
+- **5. BI Tool Setup**: Select and configure a Business Intelligence (BI) tool to connect with the SQL LRS for data analysis and visualization through dashboards.
 
-**6. Measurement Strategy & KPIs**  
-Identify and document key metrics and KPIs relevant to customer engagement and learning outcomes, planning their visualization and ongoing tracking.
+- **6. Measurement Strategy & KPIs**: Identify and document key metrics and KPIs relevant to customer engagement and learning outcomes, planning their visualization and ongoing tracking.
 
-**7. Data Model & Collection**  
-Develop a comprehensive data model supporting the project's measurement strategy, and implement mechanisms for data collection across all systems.
+- **7. Data Model & Collection**: Develop a comprehensive data model supporting the project's measurement strategy, and implement mechanisms for data collection across all systems.
 
-**8. Application Segment for Scenario**  
-Choose a segment of Akaunting for a fictional scenario, setting up user interaction tracking and xAPI reporting for customer usage measurement.
+- **8. Application Segment for Scenario**: Choose a segment of Akaunting for a fictional scenario, setting up user interaction tracking and xAPI reporting for customer usage measurement.
 
-**9. Fictional LMS Course Content**  
-Create course content within Moodle that includes xAPI activities, focusing on Akaunting use, and test for correct xAPI data generation and sending.
+- **9. Fictional LMS Course Content**: Create course content within Moodle that includes xAPI activities, focusing on Akaunting use, and test for correct xAPI data generation and sending.
 
-**10. Fictional Documentation Article**  
-Develop a documentation article on an Astro-based page, designed to send xAPI statements for reader interactions, relevant to project goals.
+- **10. Fictional Documentation Article**: Develop a documentation article on an Astro-based page, designed to send xAPI statements for reader interactions, relevant to project goals.
 
-**11. Fictional Video Enablement Content**  
-Produce video content for the documentation page to enhance user enablement, incorporating xAPI tracking for interaction analysis.
+- **11. Fictional Video Enablement Content**: Produce video content for the documentation page to enhance user enablement, incorporating xAPI tracking for interaction analysis.
 
-**12. Fictional DAP Onboarding Content**  
-Design and implement onboarding content within Pendo for the Akaunting product, configuring xAPI tracking for user interaction insights.
+- **12. Fictional DAP Onboarding Content**: Design and implement onboarding content within Pendo for the Akaunting product, configuring xAPI tracking for user interaction insights.
 
-**13. LRS Data Integration**  
-Ensure all data sources (webpage, LMS, DAP) are correctly configured and integrated to send xAPI statements to the SQL LRS, conducting tests for data flow accuracy.
+- **13. LRS Data Integration**: Ensure all data sources (webpage, LMS, DAP) are correctly configured and integrated to send xAPI statements to the SQL LRS, conducting tests for data flow accuracy.
 
-**14. BI Integration & Data Model**  
-Complete the integration of the BI tool with the LRS, ensuring data accuracy in dashboards and reports, and refine the data model based on initial insights.
+- **14. BI Integration & Data Model**: Complete the integration of the BI tool with the LRS, ensuring data accuracy in dashboards and reports, and refine the data model based on initial insights.
 
-**15. System Testing**  
-Conduct thorough testing of all systems and integrations to validate the reliability and accuracy of data capture, reporting, and the effectiveness of the measurement strategy.
+- **15. System Testing**: Conduct thorough testing of all systems and integrations to validate the reliability and accuracy of data capture, reporting, and the effectiveness of the measurement strategy.
 
 # Tools for the Proof of Concept
 The proof of concept for our project incorporates a selection of tools chosen for their simplicity, adaptability, and cost-effectiveness:
