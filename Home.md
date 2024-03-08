@@ -9,7 +9,7 @@ The current operational framework of scenario is depicted as a siloed and segmen
 
 # Proposed approach to scenario
 The proof of concept is designed to automate the aggregation and implement a data plan to transparently demonstrate the effect of initiatives on customer engagement and enablement. Moving away from the retrospective assemblage of disparate data points to gauge success, this method seeks to establish a proactive and integrated framework for analyzing the influence of learning efforts from the beginning. The accompanying visual diagram conveys this new approach, with streams of data from Community Forums, Marketing Campaigns, LMS Activity, and Product Telemetry converging into a Learning Record Store (LRS). This consolidation is meant to facilitate a seamless flow into BI Reporting, where data modeling and analysis can provide immediate insights into the impact of learning initiatives, confirm user enablement, and accelerate feedback response times, offering a more holistic view of success and enablement measurements.
-![image](https://github.com/bilarikan/learning-experiments-xapi/assets/11860423/50c1286d-6322-42ed-99e2-5f954caf9c83)
+![image](https://github.com/bilarikan/learning-experiments-xapi/assets/11860423/157e76fc-de00-4a1e-84cc-901b6e7a7784)
 
 # Initial Milestones Established
 This section outlines the key milestones for the project, each representing a critical phase in the development and implementation process. The milestones cover everything from the initial setup and integration of technologies like xAPI, LMS, DAP, and BI tools, to the creation of fictional content for testing, and finally, to comprehensive system testing.
