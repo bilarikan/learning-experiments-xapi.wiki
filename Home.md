@@ -54,6 +54,8 @@ The proof of concept for our project incorporates a selection of tools chosen fo
 - **xAPI**: The backbone for tracking and recording learning experiences, providing a standardized data format for our experiments.
 - **SQL LRS**: A reliable data repository to store xAPI statements, enabling structured storage and retrieval for analysis.
 - **Docker**: Used to containerize the components of our project, ensuring that the entire proof of concept is easy to replicate and deploy.
+- **GitHub**: Hosts the experiment's codebase, version control and collaboration, the integrated Wiki is used to document the solution processes, and the integrated Project tool helps to monitor progress.
+
 
 These tools are integral to our project, serving specific roles from data collection to analysis, ensuring that our proof of concept remains practical and accessible for collaboration and validation.
 
