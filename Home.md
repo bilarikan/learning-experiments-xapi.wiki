@@ -59,6 +59,19 @@ Complete the integration of the BI tool with the LRS, ensuring data accuracy in 
 **15. System Testing**  
 Conduct thorough testing of all systems and integrations to validate the reliability and accuracy of data capture, reporting, and the effectiveness of the measurement strategy.
 
+# Tools for the Proof of Concept
+The proof of concept for our project incorporates a selection of tools chosen for their simplicity, adaptability, and cost-effectiveness:
+
+- **Astro Framework**: Utilized for creating fast-loading, static web content that is essential for front-end interface experiments.
+- **Akaunting**: An open-source financial platform that will act as the backdrop for testing business application interactions.
+- **Pendo**: Employed for gathering in-depth user behavior data within our product, essential for real-time engagement analytics.
+- **EazyBI**: Chosen for its robust data visualization capabilities, it will serve as our main tool for analyzing and reporting outcomes.
+- **xAPI**: The backbone for tracking and recording learning experiences, providing a standardized data format for our experiments.
+- **SQL LRS**: A reliable data repository to store xAPI statements, enabling structured storage and retrieval for analysis.
+- **Docker**: Used to containerize the components of our project, ensuring that the entire proof of concept is easy to replicate and deploy.
+
+These tools are integral to our project, serving specific roles from data collection to analysis, ensuring that our proof of concept remains practical and accessible for collaboration and validation.
+
 # Reading List
 **Astro** The web framework for content driven sites
 * Home page [link](https://astro.build/)
