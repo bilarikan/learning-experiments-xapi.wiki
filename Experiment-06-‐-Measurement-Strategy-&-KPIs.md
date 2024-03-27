@@ -42,9 +42,9 @@ For the draft, I went with the following:
   
 Let's break it down into the SMART goal components: 
 * Specific `Increase customer proficiency and product usage`
-* Measurable `within the first 3 months of subscription`
+* Measurable `and contribute to a 10% increase in ACV and New Units`
 * Achievable `to enhance customer retention`
-* Relevant `and contribute to a 10% increase in ACV and New Units`
+* Relevant `within the first 3 months of subscription`
 * Time-bound `by the end of the fiscal year`
     
 
