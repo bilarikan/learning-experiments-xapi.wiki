@@ -75,7 +75,7 @@ Now let's map the KPIs to measurements and pose the possible questions answered 
 | 03    | Increase the completion rate of the onboarding process for new customers to 90% within their first month of subscription.       | 1. Percentage of new customers completing the onboarding process.                              | 1. Are customers engaging with and completing the onboarding process?<br>2. Where do most drop-offs occur? |
 | 04    | Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription. | 1. Composite score of feature use, onboarding completion, and learning content interaction.     | 1. How engaged are customers with the product and learning materials?<br>2. What correlates most strongly with increased engagement? |
 
-
-
+# SMART KPIs
+Based on the SMART KPIs, let's craft prototype xAPI statements for the different systems that would be sending data to the Learning Record Store (LRS). These statements will reflect the measures that support the identified KPIs. Though this won't be a complete list to start, following the implementation of the different systems and testing the type
 
 
