@@ -16,21 +16,25 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 
 # SMART Goal statement
 **The fictional scenario for this learning experiment**  
-In the fictional scenario of this project a Software as a Service (SaaS) product team is focusing on Annual Contract Value (ACV) and New Units for the product, a Learning team creates the content to help customers learn and use the product effectively and with reduce friction. the SMART goal should aim to ensure customers can effectively use the product, leading to higher satisfaction, retention, and ultimately contributing to the growth of ACV and New Units.
+In the fictional scenario of this project a Software as a Service (SaaS) product team is focusing on Annual Contract Value (ACV) and New Units for the product, a Learning team creates the content to help customers learn and use the product effectively and with reduce friction. the SMART goal should aim to ensure customers can effectively use the product, leading to higher satisfaction, retention, and ultimately contributing to the growth of ACV and New Units.  
+  
+The primary target audience of the metrics will be the Product Manager (PM) and Product Marketing Manager (PMM) of the product and Chief Learning Officer (CLO) of the organization. Secondary audiences that are important stakeholders who may still important but not the immediate target audience of the metrics: Learners/Users, Content Creators, Training Delivery/Deployment Team, Technology Team, Subject Matter Experts (SMEs), and other Organizational Departments.
   
 **SMART goals should be:**  
 * Specific - clear and focused on a particular business goal
 * Measurable - quantifiable and able to show progress toward benchmark or completion
 * Achievable - a target that is realistic and attainable
 * Relevant - related to business impact
-* Time-bound - applies to a specific date range or timeline; start/end,etc
+* Time-bound - applies to a specific date range or timeline
   
-I went with the following: 
+For the draft, I went with the following: 
 > Increase customer proficiency and product usage within the first 3 months of subscription to enhance customer retention and contribute to a 10% increase in ACV and New Units by the end of the fiscal year.
   
-to break it down into the SMART goal components: 
+Let's break it down into the SMART goal components: 
 * Specific `Increase customer proficiency and product usage`
 * Measurable `within the first 3 months of subscription`
 * Achievable `to enhance customer retention`
 * Relevant `and contribute to a 10% increase in ACV and New Units`
 * Time-bound `by the end of the fiscal year`
+    
+
