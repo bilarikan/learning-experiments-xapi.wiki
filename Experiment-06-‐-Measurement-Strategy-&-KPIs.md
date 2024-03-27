@@ -24,6 +24,14 @@ In the fictional scenario of this project a Software as a Service (SaaS) product
 * Achievable - a target that is realistic and attainable
 * Relevant - related to business impact
 * Time-bound - applies to a specific date range or timeline; start/end,etc
-
-
-
+  
+I went with the following: 
+```
+Increase customer proficiency and product usage within the first 3 months of subscription to enhance customer retention and contribute to a 10% increase in ACV and New Units by the end of the fiscal year.
+```
+to break it down into the SMART goal components: 
+* Specific `Increase customer proficiency and product usage`
+* Measurable `within the first 3 months of subscription`
+* Achievable `to enhance customer retention`
+* Relevant `and contribute to a 10% increase in ACV and New Units`
+* Time-bound `by the end of the fiscal year`
