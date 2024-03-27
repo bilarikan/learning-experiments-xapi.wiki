@@ -30,7 +30,7 @@ Secondary audiences that are important stakeholders who may still important but 
 * Subject Matter Experts (SMEs)
 * Other Organizational Departments  
   
-**SMART goals should be:**  
+**It is important to note SMART goals should be:**  
 * Specific - clear and focused on a particular business goal
 * Measurable - quantifiable and able to show progress toward benchmark or completion
 * Achievable - a target that is realistic and attainable
