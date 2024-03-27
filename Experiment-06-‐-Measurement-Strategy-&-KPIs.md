@@ -46,5 +46,24 @@ Let's break it down into the SMART goal components:
 * Achievable `within the first 3 months of subscription`
 * Relevant `to enhance customer retention`
 * Time-bound `by the end of the fiscal year`
-    
+  
+# SMART KPIs
+From the SMART Goal we'll establish a few questions that may help determine the SMART KPIs: 
+  
+**Are they using it?**
+Increase the rate at which new customers engage with key features of the product by 25% within their first 90 days of subscription.
+  
+**Are they having difficulty using it?**
+Achieve a 15% reduction in support tickets related to basic functionality and feature use among new customers in their first 90 days.
+  
+**Did they complete it?**
+Increase the completion rate of the onboarding process for new customers to 90% within their first month of subscription.
+  
+**Did the learning help?**
+Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription.
+
+
+
+
+
 
