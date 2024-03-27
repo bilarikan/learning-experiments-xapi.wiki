@@ -9,8 +9,11 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 > - [ ] Documenting the final established xAPI statements that will make up the xAPI data configuration and design to meet our measurement strategy
   
 **Prerequisites**  
-None really. Though knowledge and experience of SMART goal setting, business impact, and Key Performance Indicators will help, I'll provide short guidance and info to help with those aspects.
-  
+* Knowledge and experience of SMART goal setting, business impact, and Key Performance Indicators will help, but I will provide short guidance and info to help with those aspects. 
+* Understanding the structure of JavaScript Object Notation (JSON) that is used with the creation of xAPI statements 
+* Understanding the xAPI specification will be needed in crafting prototype xAPI statements that more accurately represent the statement that will come out of the various systems
+* Understanding the types of measurement used in the Learning & Development (L&D) industry will be needed to craft prototype statements that will actually help report, collect, and analyze the type of data that will meet the measurement strategy
+
 # SMART Goal statement
 
 
