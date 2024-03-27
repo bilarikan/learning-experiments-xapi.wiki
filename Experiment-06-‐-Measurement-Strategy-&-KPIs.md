@@ -15,7 +15,7 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 * Understanding the types of measurement used in the Learning & Development (L&D) industry will be needed to craft prototype statements that will actually help report, collect, and analyze the type of data that will meet the measurement strategy
 
 # SMART Goal statement
-**Quick reminder of the scenario for this learning experiment**  
+**The fictional scenario for this learning experiment**  
 In the fictional scenario of this project a Software as a Service (SaaS) product team is focusing on Annual Contract Value (ACV) and New Units for the product, a Learning team creates the content to help customers learn and use the product effectively and with reduce friction. the SMART goal should aim to ensure customers can effectively use the product, leading to higher satisfaction, retention, and ultimately contributing to the growth of ACV and New Units.
   
 **SMART goals should be:**  
