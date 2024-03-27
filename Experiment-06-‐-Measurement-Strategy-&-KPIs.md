@@ -5,6 +5,6 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 > - Determine draft SMART KPIs that alight with the SMART goal
 > - Map the SMART KPIs to measurement, making sure to note what questions are being answered by the data collected
 > - Create prototype/pseudo xAPI statements that would match the data collection requirements, reporting, and analysis of the measurement
-> [] Testing with the systems to see if the pseudo xAPI statements are reproducible, or if another type of data can meet the same data collection requirements, reporting, and analysis of the measurement
+> []- Testing with the systems to see if the pseudo xAPI statements are reproducible, or if another type of data can meet the same data collection requirements, reporting, and analysis of the measurement
 > * Documenting the final established xAPI statements that will make up the xAPI data configuration and design to meet our measurement strategy
 
