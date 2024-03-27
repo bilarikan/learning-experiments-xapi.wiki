@@ -62,8 +62,10 @@ Increase the completion rate of the onboarding process for new customers to 90% 
 **Did the learning help?**  
 Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription.
 
-#KPIs Mapped to Measures
+# KPIs Mapped to Measures
+Now let's map the KPIs to measurements and pose the possible questions answered by the data:
 
+  
 | KPI # | Key Performance Indicator (KPI)                                                                                              | Measure(s)                                                                                   | Possible Questions Answered by the Data                              |
 |-------|-------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
 | 01    | Increase the rate at which new customers engage with key features of the product by 25% within their first 90 days of subscription. | 1. Percentage of key features used by new customers within the first 90 days.                  | 1. Are customers using the most valuable features?<br>2. What features are they using or ignoring?        |
