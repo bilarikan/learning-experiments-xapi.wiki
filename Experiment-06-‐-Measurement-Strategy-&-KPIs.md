@@ -18,7 +18,16 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 **The fictional scenario for this learning experiment**  
 In the fictional scenario of this project a Software as a Service (SaaS) product team is focusing on Annual Contract Value (ACV) and New Units for the product, a Learning team creates the content to help customers learn and use the product effectively and with reduce friction. the SMART goal should aim to ensure customers can effectively use the product, leading to higher satisfaction, retention, and ultimately contributing to the growth of ACV and New Units.  
   
-The primary target audience of the metrics will be the Product Manager (PM) and Product Marketing Manager (PMM) of the product and Chief Learning Officer (CLO) of the organization. Secondary audiences that are important stakeholders who may still important but not the immediate target audience of the metrics: Learners/Users, Content Creators, Training Delivery/Deployment Team, Technology Team, Subject Matter Experts (SMEs), and other Organizational Departments.
+The primary target audience of the metrics will be:  
+* Product Manager (PM) and Product Marketing Manager (PMM) of the product
+* Chief Learning Officer (CLO) of the organization  
+Secondary audiences that are important stakeholders who may still important but not the immediate target audience of the metrics:  
+* Learners/Users
+* Content Creators
+* Learning Delivery/Deployment Team
+* Technology Team
+* Subject Matter Experts (SMEs)
+* Other Organizational Departments  
   
 **SMART goals should be:**  
 * Specific - clear and focused on a particular business goal
