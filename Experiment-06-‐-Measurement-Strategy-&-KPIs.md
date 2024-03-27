@@ -13,6 +13,8 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 * Understanding the structure of JavaScript Object Notation (JSON) that is used with the creation of xAPI statements 
 * Understanding the xAPI specification will be needed in crafting prototype xAPI statements that more accurately represent the statement that will come out of the various systems
 * Understanding the types of measurement used in the Learning & Development (L&D) industry will be needed to craft prototype statements that will actually help report, collect, and analyze the type of data that will meet the measurement strategy
+* Quietly give thanks to Jason Haag, Becky Goldberg, Meg Fairchild, Zsolt Olah, and Amy Parent for coming up with this measurement strategy approach.
+
 
 # SMART Goal statement
 **The fictional scenario for this learning experiment**  
