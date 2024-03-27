@@ -21,6 +21,7 @@ In the fictional scenario of this project a Software as a Service (SaaS) product
 The primary target audience of the metrics will be:  
 * Product Manager (PM) and Product Marketing Manager (PMM) of the product
 * Chief Learning Officer (CLO) of the organization  
+  
 Secondary audiences that are important stakeholders who may still important but not the immediate target audience of the metrics:  
 * Learners/Users
 * Content Creators
