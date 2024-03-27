@@ -9,9 +9,8 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 > - [ ] Documenting the final established xAPI statements that will make up the xAPI data configuration and design to meet our measurement strategy
   
 **Prerequisites** 
-* 
-
-
+None really. Though knowledge and experience of SMART goal setting, business impact, and Key Performance Indicators will help, I'll provide short guidance and info to help with those aspects.
+  
 # SMART Goal statement
 
 
