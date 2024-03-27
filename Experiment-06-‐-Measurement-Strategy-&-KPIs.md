@@ -62,6 +62,14 @@ Increase the completion rate of the onboarding process for new customers to 90% 
 **Did the learning help?**  
 Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription.
 
+#KPIs Mapped to Measures
+
+| KPI # | Key Performance Indicator (KPI)                                                                                              | Measure(s)                                                                                   | Possible Questions Answered by the Data                              |
+|-------|-------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| 01    | Increase the rate at which new customers engage with key features of the product by 25% within their first 90 days of subscription. | Percentage of key features used by new customers within the first 90 days.                  | Are customers using the most valuable features? What features are they using or ignoring?        |
+| 02    | Achieve a 15% reduction in support tickets related to basic functionality and feature use among new customers in their first 90 days. | Number of support tickets filed by new customers related to basic functionality and feature use. | Is the learning content reducing confusion and issues? Which areas are still generating the most support requests? |
+| 03    | Increase the completion rate of the onboarding process for new customers to 90% within their first month of subscription.       | Percentage of new customers completing the onboarding process.                              | Are customers engaging with and completing the onboarding process? Where do most drop-offs occur? |
+| 04    | Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription. | Composite score of feature use, onboarding completion, and learning content interaction.     | How engaged are customers with the product and learning materials? What correlates most strongly with increased engagement? |
 
 
 
