@@ -24,13 +24,14 @@ The primary target audience of the metrics will be:
 * Product Manager (PM) and Product Marketing Manager (PMM) of the product
 * Chief Learning Officer (CLO) of the organization  
   
-Secondary audiences that are important stakeholders who may still important but not the immediate target audience of the metrics:  
+While not the primary focus of our metrics, secondary stakeholders—including:
 * Learners/Users
 * Content Creators
 * Learning Delivery/Deployment Team
 * Technology Team
 * Subject Matter Experts (SMEs)
-* Other Organizational Departments  
+* Other Organizational Departments
+-remain crucial to our measurement strategy, playing significant roles in the broader context of our objectives. 
   
 **It is important to note SMART goals should be:**  
 * Specific - clear and focused on a particular business goal
