@@ -84,3 +84,172 @@ Systems planned to be used for this project initially:
 * **Documentation Page:** Again, using Astro Framework to create a demo documentation page for a feature in the product
 * **Learning Management System (LMS):** Moodle's Open Source Learning Platform
 * **Product Telemetry:** Using the Akaunting open source accounting application with the implementation of Pendo, the Digital Adoption Platform (DAP) to have an in product onboarding tutorial and reporting user activity in the product
+
+
+1. Community Forum (Astro Framework)
+For the community forum, we're interested in tracking engagement with forum posts related to key product features, to understand if customers are discussing and using these features.
+
+Prototype xAPI Statement:
+
+json
+Copy code
+{
+  "actor": {
+    "name": "User Name",
+    "mbox": "mailto:user@example.com"
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/participated",
+    "display": {"en-US": "participated"}
+  },
+  "object": {
+    "id": "https://forum.example.com/posts/[post-id]",
+    "definition": {
+      "name": {"en-US": "Forum Post on [Feature Name]"},
+      "description": {"en-US": "User participated in a discussion on [Feature Name]."},
+      "type": "http://adlnet.gov/expapi/activities/discussion"
+    }
+  },
+  "context": {
+    "registration": "[unique-registration-id]",
+    "platform": "Community Forum",
+    "language": "en-US",
+    "extensions": {
+      "http://id.tincanapi.com/extension/topic": "[Feature Name]",
+      "http://id.tincanapi.com/extension/engagement-level": "High/Medium/Low"
+    }
+  }
+}
+This statement measures engagement levels in discussions on key features, directly contributing to KPI 01 by tracking which features are being used and discussed.
+
+2. Marketing Campaign Page (Astro Framework)
+Here, the focus is on tracking visits to a marketing campaign page which promotes key product features or onboarding content.
+
+Prototype xAPI Statement:
+
+json
+Copy code
+{
+  "actor": {
+    "name": "User Name",
+    "mbox": "mailto:user@example.com"
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/accessed",
+    "display": {"en-US": "accessed"}
+  },
+  "object": {
+    "id": "https://campaign.example.com/[campaign-name]",
+    "definition": {
+      "name": {"en-US": "Marketing Campaign for [Feature Name]"},
+      "description": {"en-US": "User accessed the marketing campaign page for [Feature Name]."},
+      "type": "http://adlnet.gov/expapi/activities/marketing-campaign"
+    }
+  },
+  "context": {
+    "registration": "[unique-registration-id]",
+    "platform": "Marketing Campaign Page",
+    "language": "en-US"
+  }
+}
+This statement tracks access to key feature promotions, helping to measure potential interest or awareness as part of KPI 01.
+
+3. Documentation Page (Astro Framework)
+Tracking interactions with documentation can reveal if users are seeking help with features, which aligns with KPI 02.
+
+Prototype xAPI Statement:
+
+json
+Copy code
+{
+  "actor": {
+    "name": "User Name",
+    "mbox": "mailto:user@example.com"
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/viewed",
+    "display": {"en-US": "viewed"}
+  },
+  "object": {
+    "id": "https://documentation.example.com/features/[feature-name]",
+    "definition": {
+      "name": {"en-US": "Feature Documentation for [Feature Name]"},
+      "description": {"en-US": "User viewed the documentation for [Feature Name]."},
+      "type": "http://adlnet.gov/expapi/activities/documentation"
+    }
+  },
+  "context": {
+    "registration": "[unique-registration-id]",
+    "platform": "Documentation Page",
+    "language": "en-US"
+  }
+}
+This statement helps to identify which features might be causing confusion or difficulties, addressing KPI 02 by tracking documentation views related to basic functionality and feature use.
+
+4. Learning Management System (LMS) - Moodle
+Tracking course completion rates in Moodle can address the onboarding process completion rate (KPI 03).
+
+Prototype xAPI Statement:
+
+json
+Copy code
+{
+  "actor": {
+    "name": "User Name",
+    "mbox": "mailto:user@example.com"
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/completed",
+    "display": {"en-US": "completed"}
+  },
+  "object": {
+    "id": "https://lms.example.com/courses/[course-id]",
+    "definition": {
+      "name": {"en-US": "Onboarding Course for [Product Name]"},
+      "description": {"en-US": "User completed the onboarding course for [Product Name]."},
+      "type": "http://adlnet.gov/expapi/activities/course"
+    }
+  },
+  "context": {
+    "registration": "[unique-registration-id]",
+    "platform": "LMS",
+    "language": "en-US"
+  }
+}
+This statement directly supports KPI 03 by measuring completion rates of the onboarding process.
+
+5. Product Telemetry (Akaunting with Pendo)
+Capturing interactions within the product can inform on both feature use and engagement levels, supporting KPIs 01 and 04.
+
+Prototype xAPI Statement:
+
+json
+Copy code
+{
+  "actor": {
+    "name": "User Name",
+    "mbox": "mailto:user@example.com"
+  },
+  "verb": {
+    "id": "http://adlnet.gov/expapi/verbs/interacted",
+    "display": {"en-US": "interacted"}
+  },
+  "object": {
+    "id": "https://product.example.com/features/[feature-name]",
+    "definition": {
+      "name": {"en-US": "[Feature Name] Interaction"},
+      "description": {"en-US": "User interacted with [Feature Name] in the product."},
+      "type": "http://adlnet.gov/expapi/activities/feature"
+    }
+  },
+  "context": {
+    "registration": "[unique-registration-id]",
+    "platform": "Product Telemetry",
+    "language": "en-US",
+    "extensions": {
+      "http://id.tincanapi.com/extension/feature-use-frequency": "Daily/Weekly/Monthly",
+      "http://id.tincanapi.com/extension/engagement-score": "[calculated-score]"
+    }
+  }
+}
+This statement is crucial for understanding feature interaction and engagement, relevant to KPIs 01 and 04, by tracking how often features are used and the engagement score based on interactions.
