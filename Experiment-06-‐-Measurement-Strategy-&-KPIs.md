@@ -489,6 +489,7 @@ Capturing interactions within the product can inform on both feature use and eng
 ```
 This statement is crucial for understanding feature interaction and engagement, relevant to KPIs 01 and 04, by tracking how often features are used and the engagement score based on interactions.
   
+### Product Telemetry Breakdown
 Actor
 ```
 {
