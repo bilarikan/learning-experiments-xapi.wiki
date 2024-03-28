@@ -90,8 +90,9 @@ For the community forum, we're interested in tracking engagement with forum post
 ```
 {
   "actor": {
-    "name": "User Name",
-    "mbox": "mailto:user@example.com"
+    "objectType": "Group",
+    "name": "New Customer Persona",
+    "member": [{"name": "Persona: Engaged New User"}]
   },
   "verb": {
     "id": "http://adlnet.gov/expapi/verbs/participated",
@@ -105,13 +106,14 @@ For the community forum, we're interested in tracking engagement with forum post
       "type": "http://adlnet.gov/expapi/activities/discussion"
     }
   },
+  "timestamp": "2024-03-27T12:00:00Z",
   "context": {
     "registration": "[unique-registration-id]",
     "platform": "Community Forum",
     "language": "en-US",
     "extensions": {
       "http://id.tincanapi.com/extension/topic": "[Feature Name]",
-      "http://id.tincanapi.com/extension/engagement-level": "High/Medium/Low"
+      "http://id.tincanapi.com/extension/engagement-level": "High"
     }
   }
 }
@@ -123,8 +125,9 @@ Here, the focus is on tracking visits to a marketing campaign page which promote
 ```
 {
   "actor": {
-    "name": "User Name",
-    "mbox": "mailto:user@example.com"
+    "objectType": "Group",
+    "name": "Prospective Customer Persona",
+    "member": [{"name": "Persona: Interested Prospect"}]
   },
   "verb": {
     "id": "http://adlnet.gov/expapi/verbs/accessed",
@@ -138,12 +141,14 @@ Here, the focus is on tracking visits to a marketing campaign page which promote
       "type": "http://adlnet.gov/expapi/activities/marketing-campaign"
     }
   },
+  "timestamp": "2024-03-27T15:00:00Z",
   "context": {
     "registration": "[unique-registration-id]",
     "platform": "Marketing Campaign Page",
     "language": "en-US"
   }
 }
+
 ```
 This statement tracks access to key feature promotions, helping to measure potential interest or awareness as part of KPI 01.
 
@@ -152,8 +157,9 @@ Tracking interactions with documentation can reveal if users are seeking help wi
 ```
 {
   "actor": {
-    "name": "User Name",
-    "mbox": "mailto:user@example.com"
+    "objectType": "Group",
+    "name": "Troubleshooting Customer Persona",
+    "member": [{"name": "Persona: Seeking Help"}]
   },
   "verb": {
     "id": "http://adlnet.gov/expapi/verbs/viewed",
@@ -167,12 +173,14 @@ Tracking interactions with documentation can reveal if users are seeking help wi
       "type": "http://adlnet.gov/expapi/activities/documentation"
     }
   },
+  "timestamp": "2024-03-27T18:00:00Z",
   "context": {
     "registration": "[unique-registration-id]",
     "platform": "Documentation Page",
     "language": "en-US"
   }
 }
+
 ```
 This statement helps to identify which features might be causing confusion or difficulties, addressing KPI 02 by tracking documentation views related to basic functionality and feature use.
 
@@ -181,8 +189,9 @@ Tracking course completion rates in Moodle can address the onboarding process co
 ```
 {
   "actor": {
-    "name": "User Name",
-    "mbox": "mailto:user@example.com"
+    "objectType": "Group",
+    "name": "Learning Enthusiast Persona",
+    "member": [{"name": "Persona: Committed Learner"}]
   },
   "verb": {
     "id": "http://adlnet.gov/expapi/verbs/completed",
@@ -196,6 +205,7 @@ Tracking course completion rates in Moodle can address the onboarding process co
       "type": "http://adlnet.gov/expapi/activities/course"
     }
   },
+  "timestamp": "2024-03-27T20:00:00Z",
   "context": {
     "registration": "[unique-registration-id]",
     "platform": "LMS",
@@ -210,8 +220,9 @@ Capturing interactions within the product can inform on both feature use and eng
 ```
 {
   "actor": {
-    "name": "User Name",
-    "mbox": "mailto:user@example.com"
+    "objectType": "Group",
+    "name": "Active User Persona",
+    "member": [{"name": "Persona: Active Feature User"}]
   },
   "verb": {
     "id": "http://adlnet.gov/expapi/verbs/interacted",
@@ -225,12 +236,13 @@ Capturing interactions within the product can inform on both feature use and eng
       "type": "http://adlnet.gov/expapi/activities/feature"
     }
   },
+  "timestamp": "2024-03-27T22:00:00Z",
   "context": {
     "registration": "[unique-registration-id]",
     "platform": "Product Telemetry",
     "language": "en-US",
     "extensions": {
-      "http://id.tincanapi.com/extension/feature-use-frequency": "Daily/Weekly/Monthly",
+      "http://id.tincanapi.com/extension/feature-use-frequency": "Daily",
       "http://id.tincanapi.com/extension/engagement-score": "[calculated-score]"
     }
   }
