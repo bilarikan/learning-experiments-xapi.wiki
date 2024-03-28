@@ -217,6 +217,59 @@ Here, the focus is on tracking visits to a marketing campaign page which promote
 
 ```
 This statement tracks access to key feature promotions, helping to measure potential interest or awareness as part of KPI 01.
+### Marketing campaign page breakdown 
+xAPI Statement Breakdown for Marketing Campaign Page
+Actor
+```
+{
+  "objectType": "Group",
+  "name": "Prospective Customer Persona",
+  "member": [{"name": "Persona: Interested Prospect"}]
+}
+```
+Purpose: Identifies the segment of users engaging with the marketing campaign. Here, the actor is not a specific individual but a group or persona representing prospective customers showing interest.
+Significance: Utilizing personas allows for the aggregation and analysis of data based on user types or behaviors, rather than individual identities. This approach is beneficial for understanding broader user engagement trends and designing targeted marketing strategies.
+Verb
+```
+{
+  "id": "http://adlnet.gov/expapi/verbs/accessed",
+  "display": {"en-US": "accessed"}
+}
+```
+Purpose: Specifies the action taken by the actor, which in this case is 'accessed'. This verb indicates that the user visited the marketing campaign page.
+Significance: The use of "accessed" as a verb highlights the initial engagement with the marketing content, which is a critical step in the marketing funnel. Measuring access to campaign pages helps gauge interest levels and the effectiveness of marketing efforts in attracting potential customers.
+Object
+```
+{
+  "id": "https://campaign.example.com/[campaign-name]",
+  "definition": {
+    "name": {"en-US": "Marketing Campaign for [Feature Name]"},
+    "description": {"en-US": "User accessed the marketing campaign page for [Feature Name]."},
+    "type": "http://adlnet.gov/expapi/activities/marketing-campaign"
+  }
+}
+```
+Purpose: The object describes the target of the actor's action, which is the marketing campaign page dedicated to a specific feature of the product.
+Significance: By specifying the campaign and feature, this component aids in assessing which marketing campaigns are more effective in drawing user attention. This analysis can inform future marketing strategies and content optimization for better engagement.
+Timestamp
+```
+"timestamp": "2024-03-27T15:00:00Z"
+```
+Purpose: Records the exact date and time when the user accessed the marketing campaign page.
+Significance: The timestamp allows for temporal analysis of marketing campaign performance, such as identifying peak times for engagement, understanding user behavior patterns over time, and measuring the immediate impact of campaign launches or updates.
+Context
+```
+{
+  "registration": "[unique-registration-id]",
+  "platform": "Marketing Campaign Page",
+  "language": "en-US"
+}
+```
+Purpose: Provides additional details about the environment and circumstances of the activity. This includes the platform used (Marketing Campaign Page), the language of the content, and a unique registration ID for tracking purposes.
+Significance:
+Platform: Knowing where the activity occurred helps differentiate between various marketing efforts and their respective platforms.
+Language: Language information ensures the content's relevance to the targeted audience, critical for global campaigns.
+Registration ID: A unique identifier for the session or user interaction, useful for correlating this activity with other actions taken by the same user or during the same session.
 
 ## Documentation Page
 Tracking interactions with documentation can reveal if users are seeking help with features, which aligns with KPI 02.
