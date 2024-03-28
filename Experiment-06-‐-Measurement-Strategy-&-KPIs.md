@@ -234,6 +234,7 @@ Actor
 }
 ```
 Purpose: Identifies the segment of users engaging with the marketing campaign. Here, the actor is not a specific individual but a group or persona representing prospective customers showing interest.
+  
 Significance: Utilizing personas allows for the aggregation and analysis of data based on user types or behaviors, rather than individual identities. This approach is beneficial for understanding broader user engagement trends and designing targeted marketing strategies.
   
 Verb
@@ -244,6 +245,7 @@ Verb
 }
 ```
 Purpose: Specifies the action taken by the actor, which in this case is 'accessed'. This verb indicates that the user visited the marketing campaign page.
+  
 Significance: The use of "accessed" as a verb highlights the initial engagement with the marketing content, which is a critical step in the marketing funnel. Measuring access to campaign pages helps gauge interest levels and the effectiveness of marketing efforts in attracting potential customers.
   
 Object
@@ -258,6 +260,7 @@ Object
 }
 ```
 Purpose: The object describes the target of the actor's action, which is the marketing campaign page dedicated to a specific feature of the product.
+  
 Significance: By specifying the campaign and feature, this component aids in assessing which marketing campaigns are more effective in drawing user attention. This analysis can inform future marketing strategies and content optimization for better engagement.
   
 Timestamp
@@ -265,6 +268,7 @@ Timestamp
 "timestamp": "2024-03-27T15:00:00Z"
 ```
 Purpose: Records the exact date and time when the user accessed the marketing campaign page.
+  
 Significance: The timestamp allows for temporal analysis of marketing campaign performance, such as identifying peak times for engagement, understanding user behavior patterns over time, and measuring the immediate impact of campaign launches or updates.
   
 Context
@@ -276,10 +280,11 @@ Context
 }
 ```
 Purpose: Provides additional details about the environment and circumstances of the activity. This includes the platform used (Marketing Campaign Page), the language of the content, and a unique registration ID for tracking purposes.
+  
 Significance:
-Platform: Knowing where the activity occurred helps differentiate between various marketing efforts and their respective platforms.
-Language: Language information ensures the content's relevance to the targeted audience, critical for global campaigns.
-Registration ID: A unique identifier for the session or user interaction, useful for correlating this activity with other actions taken by the same user or during the same session.
+* Platform: Knowing where the activity occurred helps differentiate between various marketing efforts and their respective platforms.
+* Language: Language information ensures the content's relevance to the targeted audience, critical for global campaigns.
+* Registration ID: A unique identifier for the session or user interaction, useful for correlating this activity with other actions taken by the same user or during the same session.
 
 ## Documentation Page
 Tracking interactions with documentation can reveal if users are seeking help with features, which aligns with KPI 02.
@@ -324,6 +329,7 @@ Actor
 }
 ```
 Purpose: Identifies a group of users represented by a persona that is engaging with the documentation. This persona reflects users who are seeking assistance or troubleshooting information.
+  
 Significance: Using personas instead of individual user data allows for privacy-respecting aggregation of behaviors. It helps identify common patterns or issues that a particular user group encounters, informing targeted improvements in documentation and support.
   
 Verb
@@ -334,6 +340,7 @@ Verb
 }
 ```
 Purpose: Specifies the action that the actor performed, which is 'viewed'. This verb indicates that the user has looked at or read through a documentation page.
+  
 Significance: Tracking views on documentation pages is essential for understanding which resources are being utilized and which are overlooked. It helps assess the effectiveness of documentation in addressing user needs and identifying areas for enhancement.
 Object
 ```
@@ -347,6 +354,7 @@ Object
 }
 ```
 Purpose: The object provides details about the specific documentation page that was viewed, related to a particular feature of the product.
+  
 Significance: This allows for granular tracking of user interest and difficulties with specific product features. By understanding which features require users to seek out documentation, the team can pinpoint areas where the product may need to be more intuitive or where additional instructional materials could be beneficial.
   
 Timestamp
@@ -354,6 +362,7 @@ Timestamp
 "timestamp": "2024-03-27T18:00:00Z"
 ```
 Purpose: Records the exact moment the documentation page was accessed.
+  
 Significance: Timestamps are vital for temporal analysis, such as identifying trends in documentation usage over time, peak periods of documentation access, and measuring the impact of documentation updates on user engagement.
   
 Context
@@ -365,10 +374,11 @@ Context
 }
 ```
 Purpose: Offers additional context about the interaction, including the platform (Documentation Page), the content language, and a unique session or user identifier.
+  
 Significance:
-Platform: Distinguishes the source of the activity, allowing for analysis across different content delivery platforms.
-Language: Ensures content accessibility and relevance to the audience, highlighting the importance of language-specific documentation.
-Registration ID: Facilitates tracking the user's journey through the documentation, enabling correlation with other actions or patterns of engagement.
+* Platform: Distinguishes the source of the activity, allowing for analysis across different content delivery platforms.
+* Language: Ensures content accessibility and relevance to the audience, highlighting the importance of language-specific documentation.
+* Registration ID: Facilitates tracking the user's journey through the documentation, enabling correlation with other actions or patterns of engagement.
 
 ## Learning Management System (LMS) - Moodle
 Tracking course completion rates in Moodle can address the onboarding process completion rate (KPI 03).
@@ -412,6 +422,7 @@ Actor
 }
 ```
 Purpose: Represents the group of users engaging with the LMS, characterized by a specific learner persona. This persona reflects individuals highly engaged in completing courses.
+  
 Significance: Personas enable the analysis of learning behaviors and patterns across similar types of users, offering insights into how different segments interact with educational content. This approach respects user privacy while providing valuable data for improving learning pathways and materials.
   
 Verb
@@ -422,6 +433,7 @@ Verb
 }
 ```
 Purpose: Specifies the action taken by the actor, indicating the completion of a course. This verb conveys achievement and progression.
+  
 Significance: Tracking course completions is critical for measuring the effectiveness of learning content and pathways. It helps identify which courses are effectively meeting learning objectives and which might need adjustments to improve learner engagement and success rates.
   
 Object
@@ -436,6 +448,7 @@ Object
 }
 ```
 Purpose: Details the specific course within the LMS that the user completed, providing context for the action.
+  
 Significance: This component allows for the tracking of engagement and completions at a granular level, helping to understand which courses are most effective at onboarding new users and contributing to their proficiency with the product. It supports targeted improvements to course content and structure, enhancing the overall learning experience.
   
 Timestamp
@@ -443,6 +456,7 @@ Timestamp
 "timestamp": "2024-03-27T20:00:00Z"
 ```
 Purpose: Marks the exact time when the course was completed, ensuring precise tracking of user progress and course effectiveness over time.
+  
 Significance: The inclusion of timestamps in learning data is vital for temporal analyses, such as understanding how long it takes users to complete courses and identifying trends in learning engagement across different times or seasons.
   
 Context
@@ -454,10 +468,11 @@ Context
 }
 ```
 Purpose: Provides additional contextual details about the learning activity, including the platform (Moodle LMS), the language of the course content, and a unique identifier for the session or user.
+  
 Significance:
-Platform: Identifies the LMS as the source of the activity, useful for integrating data across various learning platforms.
-Language: Ensures the relevance and accessibility of learning content to diverse user groups.
-Registration ID: Allows for the correlation of this specific learning activity with other actions or courses completed by the same user, enabling a comprehensive view of the learner's journey.
+* Platform: Identifies the LMS as the source of the activity, useful for integrating data across various learning platforms.
+* Language: Ensures the relevance and accessibility of learning content to diverse user groups.
+* Registration ID: Allows for the correlation of this specific learning activity with other actions or courses completed by the same user, enabling a comprehensive view of the learner's journey.
 
 ## Product Telemetry (Akaunting with Pendo)
 Capturing interactions within the product can inform on both feature use and engagement levels, supporting KPIs 01 and 04.
@@ -504,6 +519,7 @@ Actor
 }
 ```
 Purpose: Represents a collective user persona engaging with the product. This persona encompasses users characterized by active interaction with specific features, capturing a broad spectrum of user behaviors without identifying individual actions.
+  
 Significance: Personas allow for the analysis of aggregated user behavior, facilitating the identification of patterns in feature use. This strategic approach supports product development decisions and user experience optimizations while maintaining user anonymity.
   
 Verb
@@ -514,6 +530,7 @@ Verb
 }
 ```
 Purpose: Describes the user's action within the product, specifically their interaction with a feature. This verb encompasses a wide range of activities, from simple clicks to complex sequences of actions.
+  
 Significance: Understanding the nature and frequency of interactions with product features is crucial for evaluating feature engagement levels. It helps identify which features are most valuable to users, which may require additional guidance or improvement, and informs onboarding and tutorial strategies.
   
 Object
@@ -528,6 +545,7 @@ Object
 }
 ```
 Purpose: Specifies the particular feature within the product that the user interacted with, providing clear context for the action.
+  
 Significance: This detailed identification of the feature involved in the interaction allows for granular analysis of user engagement across the product's ecosystem. It aids in recognizing which features drive the most user engagement and satisfaction, guiding the prioritization of development and optimization efforts.
   
 Timestamp
@@ -535,6 +553,7 @@ Timestamp
 "timestamp": "2024-03-27T22:00:00Z"
 ```
 Purpose: Indicates the exact moment of the interaction, ensuring precise temporal tracking of user activities.
+  
 Significance: Timestamps are essential for temporal analysis, such as understanding user behavior patterns over time, assessing the immediate impact of new features or updates, and optimizing feature accessibility based on user activity peaks.
   
 Context
@@ -550,9 +569,10 @@ Context
 }
 ```
 Purpose: Provides additional details about the interaction, including the platform used (Product Telemetry), the language setting, and specific metrics like feature use frequency and engagement score.
+  
 Significance:
-Platform: Identifies the digital environment where the interaction occurred, distinguishing between different contexts of use.
-Language: Highlights the importance of localized user experiences and content accessibility.
-Extensions:
-Feature Use Frequency: Offers insights into how often users engage with specific features, which is invaluable for identifying core functionalities and potential areas for enhancement.
-Engagement Score: A calculated metric providing a quantitative measure of user engagement with the feature, aiding in the evaluation of feature effectiveness and user satisfaction.
+* Platform: Identifies the digital environment where the interaction occurred, distinguishing between different contexts of use.
+* Language: Highlights the importance of localized user experiences and content accessibility.
+* Extensions:
+* Feature Use Frequency: Offers insights into how often users engage with specific features, which is invaluable for identifying core functionalities and potential areas for enhancement.
+* Engagement Score: A calculated metric providing a quantitative measure of user engagement with the feature, aiding in the evaluation of feature effectiveness and user satisfaction.
