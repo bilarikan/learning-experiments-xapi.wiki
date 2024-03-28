@@ -85,14 +85,9 @@ Systems planned to be used for this project initially:
 * **Learning Management System (LMS):** Moodle's Open Source Learning Platform
 * **Product Telemetry:** Using the Akaunting open source accounting application with the implementation of Pendo, the Digital Adoption Platform (DAP) to have an in product onboarding tutorial and reporting user activity in the product
 
-
-1. Community Forum (Astro Framework)
+## Community Forum
 For the community forum, we're interested in tracking engagement with forum posts related to key product features, to understand if customers are discussing and using these features.
-
-Prototype xAPI Statement:
-
-json
-Copy code
+```
 {
   "actor": {
     "name": "User Name",
@@ -120,15 +115,12 @@ Copy code
     }
   }
 }
+```
 This statement measures engagement levels in discussions on key features, directly contributing to KPI 01 by tracking which features are being used and discussed.
 
-2. Marketing Campaign Page (Astro Framework)
+## Marketing Campaign Page
 Here, the focus is on tracking visits to a marketing campaign page which promotes key product features or onboarding content.
-
-Prototype xAPI Statement:
-
-json
-Copy code
+```
 {
   "actor": {
     "name": "User Name",
@@ -152,15 +144,12 @@ Copy code
     "language": "en-US"
   }
 }
+```
 This statement tracks access to key feature promotions, helping to measure potential interest or awareness as part of KPI 01.
 
-3. Documentation Page (Astro Framework)
+## Documentation Page
 Tracking interactions with documentation can reveal if users are seeking help with features, which aligns with KPI 02.
-
-Prototype xAPI Statement:
-
-json
-Copy code
+```
 {
   "actor": {
     "name": "User Name",
@@ -184,15 +173,12 @@ Copy code
     "language": "en-US"
   }
 }
+```
 This statement helps to identify which features might be causing confusion or difficulties, addressing KPI 02 by tracking documentation views related to basic functionality and feature use.
 
-4. Learning Management System (LMS) - Moodle
+## Learning Management System (LMS) - Moodle
 Tracking course completion rates in Moodle can address the onboarding process completion rate (KPI 03).
-
-Prototype xAPI Statement:
-
-json
-Copy code
+```
 {
   "actor": {
     "name": "User Name",
@@ -216,15 +202,12 @@ Copy code
     "language": "en-US"
   }
 }
+```
 This statement directly supports KPI 03 by measuring completion rates of the onboarding process.
 
-5. Product Telemetry (Akaunting with Pendo)
+## Product Telemetry (Akaunting with Pendo)
 Capturing interactions within the product can inform on both feature use and engagement levels, supporting KPIs 01 and 04.
-
-Prototype xAPI Statement:
-
-json
-Copy code
+```
 {
   "actor": {
     "name": "User Name",
@@ -252,4 +235,5 @@ Copy code
     }
   }
 }
+```
 This statement is crucial for understanding feature interaction and engagement, relevant to KPIs 01 and 04, by tracking how often features are used and the engagement score based on interactions.
