@@ -309,6 +309,7 @@ Tracking interactions with documentation can reveal if users are seeking help wi
 This statement helps to identify which features might be causing confusion or difficulties, addressing KPI 02 by tracking documentation views related to basic functionality and feature use.
 
 ### Documentation page breakdown
+  
 Actor
 ```
 {
@@ -319,6 +320,7 @@ Actor
 ```
 Purpose: Identifies a group of users represented by a persona that is engaging with the documentation. This persona reflects users who are seeking assistance or troubleshooting information.
 Significance: Using personas instead of individual user data allows for privacy-respecting aggregation of behaviors. It helps identify common patterns or issues that a particular user group encounters, informing targeted improvements in documentation and support.
+  
 Verb
 ```
 {
@@ -341,12 +343,14 @@ Object
 ```
 Purpose: The object provides details about the specific documentation page that was viewed, related to a particular feature of the product.
 Significance: This allows for granular tracking of user interest and difficulties with specific product features. By understanding which features require users to seek out documentation, the team can pinpoint areas where the product may need to be more intuitive or where additional instructional materials could be beneficial.
+  
 Timestamp
 ```
 "timestamp": "2024-03-27T18:00:00Z"
 ```
 Purpose: Records the exact moment the documentation page was accessed.
 Significance: Timestamps are vital for temporal analysis, such as identifying trends in documentation usage over time, peak periods of documentation access, and measuring the impact of documentation updates on user engagement.
+  
 Context
 ```
 {
@@ -391,6 +395,64 @@ Tracking course completion rates in Moodle can address the onboarding process co
 }
 ```
 This statement directly supports KPI 03 by measuring completion rates of the onboarding process.
+
+### Learning Management System (LMS) Breakdown
+  
+Actor
+```
+{
+  "objectType": "Group",
+  "name": "Learning Enthusiast Persona",
+  "member": [{"name": "Persona: Committed Learner"}]
+}
+```
+Purpose: Represents the group of users engaging with the LMS, characterized by a specific learner persona. This persona reflects individuals highly engaged in completing courses.
+Significance: Personas enable the analysis of learning behaviors and patterns across similar types of users, offering insights into how different segments interact with educational content. This approach respects user privacy while providing valuable data for improving learning pathways and materials.
+  
+Verb
+```
+{
+  "id": "http://adlnet.gov/expapi/verbs/completed",
+  "display": {"en-US": "completed"}
+}
+```
+Purpose: Specifies the action taken by the actor, indicating the completion of a course. This verb conveys achievement and progression.
+Significance: Tracking course completions is critical for measuring the effectiveness of learning content and pathways. It helps identify which courses are effectively meeting learning objectives and which might need adjustments to improve learner engagement and success rates.
+  
+Object
+```
+{
+  "id": "https://lms.example.com/courses/[course-id]",
+  "definition": {
+    "name": {"en-US": "Onboarding Course for [Product Name]"},
+    "description": {"en-US": "User completed the onboarding course for [Product Name]."},
+    "type": "http://adlnet.gov/expapi/activities/course"
+  }
+}
+```
+Purpose: Details the specific course within the LMS that the user completed, providing context for the action.
+Significance: This component allows for the tracking of engagement and completions at a granular level, helping to understand which courses are most effective at onboarding new users and contributing to their proficiency with the product. It supports targeted improvements to course content and structure, enhancing the overall learning experience.
+  
+Timestamp
+```
+"timestamp": "2024-03-27T20:00:00Z"
+```
+Purpose: Marks the exact time when the course was completed, ensuring precise tracking of user progress and course effectiveness over time.
+Significance: The inclusion of timestamps in learning data is vital for temporal analyses, such as understanding how long it takes users to complete courses and identifying trends in learning engagement across different times or seasons.
+  
+Context
+```
+{
+  "registration": "[unique-registration-id]",
+  "platform": "LMS",
+  "language": "en-US"
+}
+```
+Purpose: Provides additional contextual details about the learning activity, including the platform (Moodle LMS), the language of the course content, and a unique identifier for the session or user.
+Significance:
+Platform: Identifies the LMS as the source of the activity, useful for integrating data across various learning platforms.
+Language: Ensures the relevance and accessibility of learning content to diverse user groups.
+Registration ID: Allows for the correlation of this specific learning activity with other actions or courses completed by the same user, enabling a comprehensive view of the learner's journey.
 
 ## Product Telemetry (Akaunting with Pendo)
 Capturing interactions within the product can inform on both feature use and engagement levels, supporting KPIs 01 and 04.
