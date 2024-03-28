@@ -30,7 +30,7 @@ While not the primary focus of our metrics, secondary stakeholders—including:
 * Learning Delivery/Deployment Team
 * Technology Team
 * Subject Matter Experts (SMEs)
-* Other Organizational Departments
+* Other Organizational Departments  
 -remain crucial to our measurement strategy, playing significant roles in the broader context of our objectives. 
   
 **It is important to note SMART goals should be:**  
