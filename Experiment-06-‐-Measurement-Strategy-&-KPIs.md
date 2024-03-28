@@ -16,10 +16,11 @@ In this experiment my aim is to establish a measurement strategy by identify Key
 * Quietly give thanks to Jason Haag, Becky Goldberg, Meg Fairchild, Zsolt Olah, and Amy Parent for coming up with this measurement strategy approach.
 
 
-# SMART Goal statement
-**The fictional scenario for this learning experiment**  
+# SMART Goal 
+## Scenario for this learning experiment
 In the fictional scenario of this project a Software as a Service (SaaS) product team is focusing on Annual Contract Value (ACV) and New Units for the product, a Learning team creates the content to help customers learn and use the product effectively and with reduce friction. the SMART goal should aim to ensure customers can effectively use the product, leading to higher satisfaction, retention, and ultimately contributing to the growth of ACV and New Units.  
   
+# Target audience
 The primary target audience of the metrics will be:  
 * Product Manager (PM) and Product Marketing Manager (PMM) of the product
 * Chief Learning Officer (CLO) of the organization  
@@ -33,15 +34,16 @@ While not the primary focus of our metrics, secondary stakeholders—including:
 * Other Organizational Departments  
 -remain crucial to our measurement strategy, playing significant roles in the broader context of our objectives. 
   
-**It is important to note SMART goals should be:**  
+## Important note: SMART goals should be:**  
 * Specific - clear and focused on a particular business goal
 * Measurable - quantifiable and able to show progress toward benchmark or completion
 * Achievable - a target that is realistic and attainable
 * Relevant - related to business impact
 * Time-bound - applies to a specific date range or timeline
   
+## The 
 For the draft, I went with the following: 
-> Increase customer proficiency and product usage within the first 3 months of subscription to enhance customer retention and contribute to a 10% increase in ACV and New Units by the end of the fiscal year.
+`Increase customer proficiency and product usage within the first 3 months of subscription to enhance customer retention and contribute to a 10% increase in ACV and New Units by the end of the fiscal year.`
   
 Let's break it down into the SMART goal components: 
 * Specific `Increase customer proficiency and product usage`
