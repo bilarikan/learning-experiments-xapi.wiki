@@ -83,4 +83,4 @@ Systems planned to be used for this project initially:
 * **Marketing Campaign Page:** Again, using Astro Framework to create the demo page of a marketing initiative
 * **Documentation Page:** Again, using Astro Framework to create a demo documentation page for a feature in the product
 * **Learning Management System (LMS):** Moodle's Open Source Learning Platform
-* **Product Telemetry:** Using the Akaunting open source accounting application with the implementation of Pendo, the Digital Adoption Platform to have an in product onboarding tutorial and telemetry reporting
+* **Product Telemetry:** Using the Akaunting open source accounting application with the implementation of Pendo, the Digital Adoption Platform (DAP) to have an in product onboarding tutorial and reporting user activity in the product
