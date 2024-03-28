@@ -133,6 +133,7 @@ Actor
 }
 ```
 Purpose: Identifies who performed the action. In this context, instead of a specific user, a persona represents a segment of users, maintaining anonymity and focusing on user behavior patterns.
+  
 Significance: By using personas, the data analysis can generalize findings across similar user types, aiding in identifying broader trends and insights without compromising individual privacy.
   
 Verb
@@ -143,6 +144,7 @@ Verb
 }
 ```
 Purpose: Describes the action that the actor performed. "Participated" indicates active engagement within the forum.
+  
 Significance: This verb helps in measuring the level of user engagement and interaction with forum content, which is essential for understanding how effectively the forum fosters community engagement around key features.
   
 Object
@@ -157,6 +159,7 @@ Object
 }
 ```
 Purpose: The object of the statement specifies what was acted upon, in this case, a forum post discussing a specific feature of the product.
+  
 Significance: Tracking interactions with specific features' discussions allows for analyzing which aspects of the product are generating the most community engagement and conversation. This analysis can inform product improvements and support strategies.
   
 Timestamp
@@ -164,6 +167,7 @@ Timestamp
 "timestamp": "2024-03-27T12:00:00Z"
 ```
 Purpose: Indicates when the activity occurred, using the ISO 8601 format for date and time.
+  
 Significance: The timestamp enables tracking of user engagement over time, essential for temporal analysis such as determining peak activity periods or measuring response times to new forum posts.
   
 Context
@@ -179,12 +183,13 @@ Context
 }
 ```
 Purpose: Provides additional contextual information about the activity, such as the platform used and specific details about the engagement.
+  
 Significance:
-Platform: Identifies the environment in which the activity took place, useful for distinguishing between various sources of data.
-Language: Ensures content understanding and inclusivity across different user demographics.
-Extensions:
-Topic: Clarifies which product feature was discussed, crucial for linking engagement to specific features.
-Engagement Level: Offers a qualitative measure of the user's participation intensity, enabling a deeper analysis of engagement quality beyond mere participation.
+* Platform: Identifies the environment in which the activity took place, useful for distinguishing between various sources of data.
+* Language: Ensures content understanding and inclusivity across different user demographics.
+* Extensions:
+  * Topic: Clarifies which product feature was discussed, crucial for linking engagement to specific features.
+  * Engagement Level: Offers a qualitative measure of the user's participation intensity, enabling a deeper analysis of engagement quality beyond mere participation.
 
 ## Marketing Campaign Page
 Here, the focus is on tracking visits to a marketing campaign page which promotes key product features or onboarding content.
