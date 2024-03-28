@@ -488,3 +488,65 @@ Capturing interactions within the product can inform on both feature use and eng
 }
 ```
 This statement is crucial for understanding feature interaction and engagement, relevant to KPIs 01 and 04, by tracking how often features are used and the engagement score based on interactions.
+  
+Actor
+```
+{
+  "objectType": "Group",
+  "name": "Active User Persona",
+  "member": [{"name": "Persona: Active Feature User"}]
+}
+```
+Purpose: Represents a collective user persona engaging with the product. This persona encompasses users characterized by active interaction with specific features, capturing a broad spectrum of user behaviors without identifying individual actions.
+Significance: Personas allow for the analysis of aggregated user behavior, facilitating the identification of patterns in feature use. This strategic approach supports product development decisions and user experience optimizations while maintaining user anonymity.
+  
+Verb
+```
+{
+  "id": "http://adlnet.gov/expapi/verbs/interacted",
+  "display": {"en-US": "interacted"}
+}
+```
+Purpose: Describes the user's action within the product, specifically their interaction with a feature. This verb encompasses a wide range of activities, from simple clicks to complex sequences of actions.
+Significance: Understanding the nature and frequency of interactions with product features is crucial for evaluating feature engagement levels. It helps identify which features are most valuable to users, which may require additional guidance or improvement, and informs onboarding and tutorial strategies.
+  
+Object
+```
+{
+  "id": "https://product.example.com/features/[feature-name]",
+  "definition": {
+    "name": {"en-US": "[Feature Name] Interaction"},
+    "description": {"en-US": "User interacted with [Feature Name] in the product."},
+    "type": "http://adlnet.gov/expapi/activities/feature"
+  }
+}
+```
+Purpose: Specifies the particular feature within the product that the user interacted with, providing clear context for the action.
+Significance: This detailed identification of the feature involved in the interaction allows for granular analysis of user engagement across the product's ecosystem. It aids in recognizing which features drive the most user engagement and satisfaction, guiding the prioritization of development and optimization efforts.
+  
+Timestamp
+```
+"timestamp": "2024-03-27T22:00:00Z"
+```
+Purpose: Indicates the exact moment of the interaction, ensuring precise temporal tracking of user activities.
+Significance: Timestamps are essential for temporal analysis, such as understanding user behavior patterns over time, assessing the immediate impact of new features or updates, and optimizing feature accessibility based on user activity peaks.
+  
+Context
+```
+{
+  "registration": "[unique-registration-id]",
+  "platform": "Product Telemetry",
+  "language": "en-US",
+  "extensions": {
+    "http://id.tincanapi.com/extension/feature-use-frequency": "Daily",
+    "http://id.tincanapi.com/extension/engagement-score": "[calculated-score]"
+  }
+}
+```
+Purpose: Provides additional details about the interaction, including the platform used (Product Telemetry), the language setting, and specific metrics like feature use frequency and engagement score.
+Significance:
+Platform: Identifies the digital environment where the interaction occurred, distinguishing between different contexts of use.
+Language: Highlights the importance of localized user experiences and content accessibility.
+Extensions:
+Feature Use Frequency: Offers insights into how often users engage with specific features, which is invaluable for identifying core functionalities and potential areas for enhancement.
+Engagement Score: A calculated metric providing a quantitative measure of user engagement with the feature, aiding in the evaluation of feature effectiveness and user satisfaction.
