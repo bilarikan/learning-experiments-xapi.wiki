@@ -34,7 +34,7 @@ While not the primary focus of our metrics, secondary stakeholders—including:
 * Other Organizational Departments  
 -remain crucial to our measurement strategy, playing significant roles in the broader context of our objectives. 
   
-## Important note: SMART goals should be:**  
+## Important note: SMART goals should be:  
 * Specific - clear and focused on a particular business goal
 * Measurable - quantifiable and able to show progress toward benchmark or completion
 * Achievable - a target that is realistic and attainable
