@@ -76,6 +76,11 @@ Now let's map the KPIs to measurements and pose the possible questions answered 
 | 04    | Increase the customer engagement score (based on feature use, onboarding completion, and interaction with learning content) by 15% within the first 3 months of subscription. | 1. Composite score of feature use, onboarding completion, and learning content interaction.     | 1. How engaged are customers with the product and learning materials?<br>2. What correlates most strongly with increased engagement? |
 
 # SMART KPIs
-Based on the SMART KPIs, let's craft prototype xAPI statements for the different systems that would be sending data to the Learning Record Store (LRS). These statements will reflect the measures that support the identified KPIs. Though this won't be a complete list to start, following the implementation of the different systems and testing the type
+Based on the SMART KPIs, let's craft prototype xAPI statements for the different systems that would be sending data to the Learning Record Store (LRS). These statements will reflect the measures that support the identified KPIs. Though this won't be a complete list to start, following the implementation of the different systems and testing the xAPI or other data they can send, a complete set of measurements and xAPI statements will be included later in this page.
 
-
+Systems planned to be used for this project initially:  
+* **Community Forum:** Astro Framework used to create static sites that represent a forum 
+* **Marketing Campaign Page:** Again, using Astro Framework to create the demo page of a marketing initiative
+* **Documentation Page:** Again, using Astro Framework to create a demo documentation page for a feature in the product
+* **Learning Management System (LMS):** Moodle's Open Source Learning Platform
+* **Product Telemetry:** Using the Akaunting open source accounting application with the implementation of Pendo, the Digital Adoption Platform to have an in product onboarding tutorial and telemetry reporting
