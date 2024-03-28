@@ -217,6 +217,7 @@ Here, the focus is on tracking visits to a marketing campaign page which promote
 
 ```
 This statement tracks access to key feature promotions, helping to measure potential interest or awareness as part of KPI 01.
+
 ### Marketing campaign page breakdown 
 xAPI Statement Breakdown for Marketing Campaign Page
 Actor
@@ -302,6 +303,59 @@ Tracking interactions with documentation can reveal if users are seeking help wi
 
 ```
 This statement helps to identify which features might be causing confusion or difficulties, addressing KPI 02 by tracking documentation views related to basic functionality and feature use.
+
+### Documentation page breakdown
+Actor
+```
+{
+  "objectType": "Group",
+  "name": "Troubleshooting Customer Persona",
+  "member": [{"name": "Persona: Seeking Help"}]
+}
+```
+Purpose: Identifies a group of users represented by a persona that is engaging with the documentation. This persona reflects users who are seeking assistance or troubleshooting information.
+Significance: Using personas instead of individual user data allows for privacy-respecting aggregation of behaviors. It helps identify common patterns or issues that a particular user group encounters, informing targeted improvements in documentation and support.
+Verb
+```
+{
+  "id": "http://adlnet.gov/expapi/verbs/viewed",
+  "display": {"en-US": "viewed"}
+}
+```
+Purpose: Specifies the action that the actor performed, which is 'viewed'. This verb indicates that the user has looked at or read through a documentation page.
+Significance: Tracking views on documentation pages is essential for understanding which resources are being utilized and which are overlooked. It helps assess the effectiveness of documentation in addressing user needs and identifying areas for enhancement.
+Object
+```
+{
+  "id": "https://documentation.example.com/features/[feature-name]",
+  "definition": {
+    "name": {"en-US": "Feature Documentation for [Feature Name]"},
+    "description": {"en-US": "User viewed the documentation for [Feature Name]."},
+    "type": "http://adlnet.gov/expapi/activities/documentation"
+  }
+}
+```
+Purpose: The object provides details about the specific documentation page that was viewed, related to a particular feature of the product.
+Significance: This allows for granular tracking of user interest and difficulties with specific product features. By understanding which features require users to seek out documentation, the team can pinpoint areas where the product may need to be more intuitive or where additional instructional materials could be beneficial.
+Timestamp
+```
+"timestamp": "2024-03-27T18:00:00Z"
+```
+Purpose: Records the exact moment the documentation page was accessed.
+Significance: Timestamps are vital for temporal analysis, such as identifying trends in documentation usage over time, peak periods of documentation access, and measuring the impact of documentation updates on user engagement.
+Context
+```
+{
+  "registration": "[unique-registration-id]",
+  "platform": "Documentation Page",
+  "language": "en-US"
+}
+```
+Purpose: Offers additional context about the interaction, including the platform (Documentation Page), the content language, and a unique session or user identifier.
+Significance:
+Platform: Distinguishes the source of the activity, allowing for analysis across different content delivery platforms.
+Language: Ensures content accessibility and relevance to the audience, highlighting the importance of language-specific documentation.
+Registration ID: Facilitates tracking the user's journey through the documentation, enabling correlation with other actions or patterns of engagement.
 
 ## Learning Management System (LMS) - Moodle
 Tracking course completion rates in Moodle can address the onboarding process completion rate (KPI 03).
