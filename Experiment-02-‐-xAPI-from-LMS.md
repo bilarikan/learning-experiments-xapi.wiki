@@ -1,7 +1,7 @@
 # Overview 
 
 ## Goal
-
+Set up a repeatable Moodle environment as the Learning Management System, incorporating xAPI tracking is some way, and report on a learning activity, and ensure correct data transmission to an LRS.
 ## Outcome
 
 ## Next Experiment
