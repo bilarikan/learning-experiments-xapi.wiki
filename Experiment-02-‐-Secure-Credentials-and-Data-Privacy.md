@@ -160,7 +160,3 @@ document.addEventListener('DOMContentLoaded', () => {
 - [OWASP Secure Coding Practices](https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/)  
 - [xAPI Specification Security Guidance](https://xapi.com/security/)  
 - [GDPR Compliance Checklist](https://gdpr.eu/checklist/)  
-
----
-
-This hardened implementation meets industry standards for secure credential handling and data privacy, making it production-ready for your capstone submission.
