@@ -1,10 +1,3 @@
-
-
-# Experiment 02 - Securing xAPI Credentials and Data Privacy  
-*Harden System Security and Protect User Privacy in xAPI Implementation*
-
----
-
 ## **Objective**  
 This experiment addresses the security risks of hardcoding xAPI credentials (API key/secret) in client-side code and ensures compliance with privacy standards for xAPI data transmission.
 
