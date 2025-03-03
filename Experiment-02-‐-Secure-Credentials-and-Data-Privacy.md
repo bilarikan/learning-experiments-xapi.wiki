@@ -1,4 +1,4 @@
-## **Objective**  
+# **Objective**  
 This experiment addresses the critical security risks of hardcoding xAPI credentials (API key/secret) in client-side code and ensures compliance with modern privacy standards during xAPI data transmission.  
 
 **Why This Matters**:  
@@ -7,7 +7,7 @@ This experiment addresses the critical security risks of hardcoding xAPI credent
 
 ---
 
-## **Problem: Insecure Credential Handling**  
+# **Secure Credential Handling**  
 
 ### **Initial Implementation Flaw**  
 ```javascript
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ---
 
-## **Data Privacy Considerations**  
+# **Data Privacy Considerations**  
 
 ### 1. **Persona-Based Pseudonymization**  
 **Why Use Personas?**  
