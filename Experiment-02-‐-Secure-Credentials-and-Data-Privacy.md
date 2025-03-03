@@ -139,10 +139,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ---
 
-Here’s the revised text with "your project" replaced with neutral phrasing like "the project" or "in the project":
-
----
-
 ## **Data Privacy Considerations**  
 
 ### 1. **Persona-Based Pseudonymization**  
