@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
 In the project, KPIs focus on **aggregate behavior patterns** (e.g., "How many new customers engaged with the forum?"), not individual tracking. Personas enable:  
 - Avoidance of personally identifiable information (PII) collection.  
 - Simplified GDPR/FERPA compliance by eliminating individual user data.  
-- Alignment with privacy-by-design ethical practices.  
+- Ethically Transparent as it eliminates individual tracking, fostering user trust.  
 
 **Example Actor Using Personas**:  
 ```json
@@ -171,17 +171,7 @@ In the project, KPIs focus on **aggregate behavior patterns** (e.g., "How many n
 
 ---
 
-### 2. **Benefits of Personas**  
-- **Reduced Compliance Risk**:  
-  No individual data → No GDPR/FERPA reporting obligations.  
-- **Scalability**:  
-  Easy addition of new personas (e.g., "Mobile User," "Help-Seeker") without retroactive changes.  
-- **Ethical Transparency**:  
-  Eliminates individual tracking, fostering user trust.  
-
----
-
-### 3. **Data Minimization**  
+### 2. **Data Minimization**  
 **What to Collect**:  
 - Persona type (e.g., "Engaged New User").  
 - Action (`verb`) and content (`object`).  
@@ -214,14 +204,12 @@ In the project, KPIs focus on **aggregate behavior patterns** (e.g., "How many n
 
 ---
 
-### 4. **Implementation Notes**  
+### **Implementation Notes**  
 - **Frontend Logic**: Assign personas dynamically based on behavior (e.g., first-time visitor → "New Customer").  
 - **Storage**: No user databases required; personas are inferred during activity capture.  
 - **Analysis**: Aggregate data by persona in the LRS/dashboard (e.g., "42% of New Customers visited the forum").  
 
----
-
-### 5. **Why This Works for the Project**  
+### **Why This Works for the Solution**  
 - **Alignment with KPIs**: Focuses on measurable trends (e.g., "Engaged New Users" vs. "Passive Visitors").  
 - **Privacy First**: Eliminates individual tracking, removing PII exposure risks.  
 - **Simplified Compliance**: No legal overhead for handling individual data.  
