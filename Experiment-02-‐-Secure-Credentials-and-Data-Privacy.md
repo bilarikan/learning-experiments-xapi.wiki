@@ -106,9 +106,9 @@ app.listen(3000, () => console.log('Proxy server running on port 3000'));
 ### 2. Environment Configuration  
 **File**: `.env` (Add to `.gitignore`)  
 ```bash
-XAPI_KEY=your_lrs_key
-XAPI_SECRET=your_lrs_secret
-XAPI_ENDPOINT=https://your-lrs.com/data/xAPI/statements
+XAPI_KEY=my_key
+XAPI_SECRET=my_secret
+XAPI_ENDPOINT=http://localhost:8080/xapi/statements
 ```  
 **Why Environment Variables?**  
 - Avoid hardcoding secrets in version control (Git).  
