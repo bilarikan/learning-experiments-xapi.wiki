@@ -11,7 +11,7 @@ This experiment addresses the critical security risks of hardcoding xAPI credent
 
 ### **Initial Implementation Flaw**  
 ```javascript
-// ❌ Vulnerable client-side code (testing only)
+// Vulnerable client-side code (for testing only)
 const apiKey = 'my_key'; 
 const apiSecret = 'my_secret';
 ```  
