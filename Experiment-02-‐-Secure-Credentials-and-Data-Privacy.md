@@ -5,7 +5,7 @@ This experiment explores how to secure xAPI credentials and enhance data privacy
 
 ---
 
-## **Step 1: Identifying the Security Risk**
+## **Identifying the Security Risk**
 
 ### **Initial Implementation (Vulnerable Approach)**
 The original client-side implementation hardcoded xAPI credentials, making them accessible to anyone through browser DevTools.
@@ -23,7 +23,7 @@ const apiSecret = 'my_secret';
 
 ---
 
-## **Step 2: Implementing a Secure Proxy**
+## **Implementing a Secure Proxy**
 
 ### **Solution: Server-Side Proxy**
 Instead of sending xAPI statements directly from the frontend, we introduce a backend proxy to handle authentication securely.
@@ -85,7 +85,7 @@ app.listen(3000, () => console.log('Proxy server running on port 3000'));
 
 ---
 
-## **Step 3: Configuring Secure Credentials**
+## **Configuring Secure Credentials**
 
 ### **Environment Variables**
 **File: `.env` (Excluded from Git)**
@@ -101,7 +101,7 @@ XAPI_ENDPOINT=https://your-lrs.com/xapi/statements
 
 ---
 
-## **Step 4: Updating the Frontend**
+## **Updating the Frontend**
 
 ### **Previous Approach** (Direct LRS Communication)
 ```javascript
@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ---
 
-## **Step 5: Enhancing Data Privacy**
+## **Enhancing Data Privacy**
 
 ### **Privacy Concern: Tracking Individual Users**
 Traditional xAPI implementations track individual learners via email (`mbox`) or unique IDs, which raises compliance risks (GDPR, FERPA).
